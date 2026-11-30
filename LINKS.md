@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-11-29. Open-source repos only.
+Names and links only. Updated 2026-11-30. Open-source repos only.
 
 ## This hub
 
@@ -11,22 +11,22 @@ Names and links only. Updated 2026-11-29. Open-source repos only.
 ## Trending today
 
 - kajisho5/ffmpeg-skill: https://github.com/kajisho5/ffmpeg-skill
+- n8n-io/nod: https://github.com/n8n-io/nod
 - alibaba/open-code-review: https://github.com/alibaba/open-code-review
 - meta/astryx: https://github.com/meta/astryx
 - GoogleChrome/modern-web-guidance-src: https://github.com/GoogleChrome/modern-web-guidance-src
-- n8n-io/nod: https://github.com/n8n-io/nod
-- backnotprop/plannotator: https://github.com/backnotprop/plannotator
-- tradermonty/claude-trading-skills: https://github.com/tradermonty/claude-trading-skills
 - elementalsouls/Claude-BugHunter: https://github.com/elementalsouls/Claude-BugHunter
 - obsidianmd/obsidian-skills: https://github.com/obsidianmd/obsidian-skills
+- backnotprop/plannotator: https://github.com/backnotprop/plannotator
+- tradermonty/claude-trading-skills: https://github.com/tradermonty/claude-trading-skills
 - dream-num/univer: https://github.com/dream-num/univer
 - ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
 - ag-ui-protocol/ag-ui: https://github.com/ag-ui-protocol/ag-ui
 - obra/superpowers: https://github.com/obra/superpowers
 - firecrawl/firecrawl: https://github.com/firecrawl/firecrawl
-- HKUDS/CLI-Anything: https://github.com/HKUDS/CLI-Anything
-- zhouxiaoka/autoclip: https://github.com/zhouxiaoka/autoclip
 - mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
+- zhouxiaoka/autoclip: https://github.com/zhouxiaoka/autoclip
+- HKUDS/CLI-Anything: https://github.com/HKUDS/CLI-Anything
 - cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
 - jingyaogong/minimind: https://github.com/jingyaogong/minimind
 - google-labs-code/stitch-skills: https://github.com/google-labs-code/stitch-skills
