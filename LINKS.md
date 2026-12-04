@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-03. Open-source repos only.
+Names and links only. Updated 2026-12-04. Open-source repos only.
 
 ## This hub
 
@@ -18,14 +18,15 @@ Names and links only. Updated 2026-12-03. Open-source repos only.
 - GoogleChrome/modern-web-guidance-src: https://github.com/GoogleChrome/modern-web-guidance-src
 - backnotprop/plannotator: https://github.com/backnotprop/plannotator
 - tradermonty/claude-trading-skills: https://github.com/tradermonty/claude-trading-skills
-- obra/superpowers: https://github.com/obra/superpowers
-- ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
 - firecrawl/firecrawl: https://github.com/firecrawl/firecrawl
+- ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
+- obra/superpowers: https://github.com/obra/superpowers
 - cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
 - ag-ui-protocol/ag-ui: https://github.com/ag-ui-protocol/ag-ui
 - zhouxiaoka/autoclip: https://github.com/zhouxiaoka/autoclip
-- dream-num/univer: https://github.com/dream-num/univer
 - mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
+- dream-num/univer: https://github.com/dream-num/univer
+- jiwoochris/artex-global: https://github.com/jiwoochris/artex-global
 - HKUDS/CLI-Anything: https://github.com/HKUDS/CLI-Anything
 - jingyaogong/minimind: https://github.com/jingyaogong/minimind
 - google-labs-code/stitch-skills: https://github.com/google-labs-code/stitch-skills
