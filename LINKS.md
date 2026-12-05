@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-04. Open-source repos only.
+Names and links only. Updated 2026-12-05. Open-source repos only.
 
 ## This hub
 
@@ -10,28 +10,22 @@ Names and links only. Updated 2026-12-04. Open-source repos only.
 
 ## Trending today
 
-- kajisho5/ffmpeg-skill: https://github.com/kajisho5/ffmpeg-skill
-- obsidianmd/obsidian-skills: https://github.com/obsidianmd/obsidian-skills
-- alibaba/open-code-review: https://github.com/alibaba/open-code-review
-- elementalsouls/Claude-BugHunter: https://github.com/elementalsouls/Claude-BugHunter
-- meta/astryx: https://github.com/meta/astryx
-- GoogleChrome/modern-web-guidance-src: https://github.com/GoogleChrome/modern-web-guidance-src
-- backnotprop/plannotator: https://github.com/backnotprop/plannotator
-- tradermonty/claude-trading-skills: https://github.com/tradermonty/claude-trading-skills
-- firecrawl/firecrawl: https://github.com/firecrawl/firecrawl
-- ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
+- stablyai/orca: https://github.com/stablyai/orca
 - obra/superpowers: https://github.com/obra/superpowers
 - cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
-- ag-ui-protocol/ag-ui: https://github.com/ag-ui-protocol/ag-ui
 - zhouxiaoka/autoclip: https://github.com/zhouxiaoka/autoclip
 - mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
-- dream-num/univer: https://github.com/dream-num/univer
-- jiwoochris/artex-global: https://github.com/jiwoochris/artex-global
-- HKUDS/CLI-Anything: https://github.com/HKUDS/CLI-Anything
-- jingyaogong/minimind: https://github.com/jingyaogong/minimind
 - google-labs-code/stitch-skills: https://github.com/google-labs-code/stitch-skills
-- Tracer-Cloud/opensre: https://github.com/Tracer-Cloud/opensre
-- openvinotoolkit/openvino: https://github.com/openvinotoolkit/openvino
+- Niko1221/Strata: https://github.com/Niko1221/Strata
+- mattpocock/skills: https://github.com/mattpocock/skills
+- VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
+- yc-software/qm: https://github.com/yc-software/qm
+- thesysdev/openui: https://github.com/thesysdev/openui
+- unslothai/unsloth: https://github.com/unslothai/unsloth
+- ggml-org/llama.cpp: https://github.com/ggml-org/llama.cpp
+- ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
+- ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
+- jundot/omlx: https://github.com/jundot/omlx
 
 ## Guides (use cases + how to)
 
@@ -56,7 +50,6 @@ Names and links only. Updated 2026-12-04. Open-source repos only.
 - anthropics/claude-plugins-official: https://github.com/anthropics/claude-plugins-official
 - alirezarezvani/claude-skills: https://github.com/alirezarezvani/claude-skills
 - vercel-labs/skills: https://github.com/vercel-labs/skills
-- mattpocock/skills: https://github.com/mattpocock/skills
 - wshobson/agents: https://github.com/wshobson/agents
 - K-Dense-AI/scientific-agent-skills: https://github.com/K-Dense-AI/scientific-agent-skills
 - fcakyon/claude-codex-settings: https://github.com/fcakyon/claude-codex-settings
@@ -73,6 +66,7 @@ Names and links only. Updated 2026-12-04. Open-source repos only.
 - heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
 - anomalyco/opencode: https://github.com/anomalyco/opencode
 - openai/codex-plugin-cc: https://github.com/openai/codex-plugin-cc
+- HKUDS/CLI-Anything: https://github.com/HKUDS/CLI-Anything
 - ahujasid/mcp-for-blender: https://github.com/ahujasid/mcp-for-blender
 - earthtojake/text-to-cad: https://github.com/earthtojake/text-to-cad
 - zanwei/design-dna: https://github.com/zanwei/design-dna
@@ -92,6 +86,7 @@ Names and links only. Updated 2026-12-04. Open-source repos only.
 
 ## Creator: video, reels and captions
 
+- kajisho5/ffmpeg-skill: https://github.com/kajisho5/ffmpeg-skill
 - 6missedcalls/video-editing-skill: https://github.com/6missedcalls/video-editing-skill
 - waseemnasir2k26/reelforge: https://github.com/waseemnasir2k26/reelforge
 - philippprimisser-max/whisper-word-captions: https://github.com/philippprimisser-max/whisper-word-captions

@@ -1,117 +1,23 @@
-# Trending for AI agents and tools: 2026-12-04
+# Trending for AI agents and tools: 2026-12-05
 
 Auto-generated from [github.com/trending](https://github.com/trending) (daily and weekly), filtered for AI, agents, skills, MCP and automation. Open-source repos are listed first. Repos marked ⚠️ have no OSI-style licence or an unusual star spike, so check before using them. Quick-start snippets are auto-extracted from each README: read the README before running anything.
 
-## [n8n-io/nod](https://github.com/n8n-io/nod)
-✅ open source · ⚠️ unusual star spike, verify before trusting · TypeScript · ★ 6,596 · +2652 stars this week
+## [stablyai/orca](https://github.com/stablyai/orca)
+✅ open source · TypeScript · ★ 157,374 · +14211 stars this week
 
-**What it is:** Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
-
-**How to start:** open the repo and follow its README.
-
-## [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
-✅ open source · Python · ★ 14,058 · +2577 stars this week
-
-**What it is:** Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-
-**Quick start (from its README):**
-```
-npx ffmpeg-skill setup
-```
-
-## [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
-✅ open source · Shell · ★ 56,135 · +2175 stars this week
-
-**What it is:** Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+**What it is:** Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 **How to start:** open the repo and follow its README.
-
-## [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-✅ open source · Go · ★ 58,094 · +1511 stars this week
-
-**What it is:** Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-
-**Quick start (from its README):**
-```
-npx skills add alibaba/open-code-review
-```
-
-## [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-✅ open source · Python · ★ 34,619 · +1422 stars today
-
-**What it is:** A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-
-**Quick start (from its README):**
-```
-/plugin marketplace add elementalsouls/Claude-BugHunter
-/plugin install claude-bughunter@elementalsouls
-```
-
-## [meta/astryx](https://github.com/meta/astryx)
-✅ open source · TypeScript · ★ 34,771 · +1409 stars this week
-
-**What it is:** An open source design system that's fully customizable and agent ready
-
-**How to start:** open the repo and follow its README.
-
-## [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
-✅ open source · TypeScript · ★ 12,530 · +1319 stars this week
-
-**What it is:** Keep your coding agent up to date with the latest web best practices
-
-**Quick start (from its README):**
-```
-npx modern-web-guidance@latest install
-```
-
-## [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
-✅ open source · TypeScript · ★ 16,386 · +1153 stars this week
-
-**What it is:** The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
-
-**Quick start (from its README):**
-```
-plannotator uninstall
-```
-
-## [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
-✅ open source · Python · ★ 9,665 · +1089 stars this week
-
-**What it is:** Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
-
-**Quick start (from its README):**
-```
-export ALPACA_API_KEY="your_api_key_id"
-  export ALPACA_SECRET_KEY="your_secret_key"
-  export ALPACA_PAPER="true"  # or "false" for live trading
-```
-
-## [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
-✅ open source · TypeScript · ★ 216,382 · +966 stars today
-
-**What it is:** Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-
-**How to start:** open the repo and follow its README.
-
-## [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-✅ open source · TypeScript · ★ 60,395 · +933 stars this week
-
-**What it is:** Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full powe...
-
-**Quick start (from its README):**
-```
-"args": ["-y", "chrome-devtools-mcp@latest", "--no-usage-statistics"]
-```
 
 ## [obra/superpowers](https://github.com/obra/superpowers)
-✅ open source · Shell · ★ 332,354 · +904 stars today
+✅ open source · Shell · ★ 333,056 · +6175 stars this week
 
 **What it is:** An agentic skills framework & software development methodology that works.
 
 **How to start:** open the repo and follow its README.
 
 ## [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
-✅ open source · HTML · ★ 78,677 · +759 stars today
+✅ open source · HTML · ★ 79,361 · +4880 stars this week
 
 **What it is:** Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
@@ -122,72 +28,22 @@ export ALPACA_API_KEY="your_api_key_id"
 npx skills add cathrynlavery/diagram-design
 ```
 
-## [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
-✅ open source · TypeScript · ★ 22,584 · +753 stars this week
-
-**What it is:** AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-
-**Quick start (from its README):**
-```
-npx create-ag-ui-app@latest
-```
-
 ## [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
-✅ open source · Python · ★ 21,695 · +694 stars today
+✅ open source · Python · ★ 22,231 · +4676 stars this week
 
 **What it is:** AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
 
 **How to start:** open the repo and follow its README.
 
 ## [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-✅ open source · Python · ★ 80,325 · +689 stars today, +4623 this week
+✅ open source · Python · ★ 80,866 · +4550 stars this week
 
 **What it is:** The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 **How to start:** open the repo and follow its README.
 
-## [dream-num/univer](https://github.com/dream-num/univer)
-✅ open source · TypeScript · ★ 32,508 · +675 stars this week
-
-**What it is:** Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
-
-**Quick start (from its README):**
-```
-pnpm add @univerjs/presets @univerjs/preset-sheets-core
-```
-
-## [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)
-✅ open source · Go · ★ 5,849 · +658 stars this week
-
-**What it is:** Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
-
-**Quick start (from its README):**
-```
-cd web && npm ci && npm run build:static && cd ..   # 1) static frontend build
-  rm -rf server/webui/dist && mkdir -p server/webui/dist && cp -a web/out/. server/webui/dist/   # 2) sync into the embed directory (avoids nesting on rebuild)
-  CGO_ENABLED=0 go build -tags embedui -o artex ./cmd/artex   # 3) compile with the frontend embedded
-  ./start.sh                                          # → http://localhost:8787
-```
-
-## [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-✅ open source · Python · ★ 70,651 · +585 stars today
-
-**What it is:** "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-
-**Quick start (from its README):**
-```
-pip install cli-anything-hub
-```
-
-## [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
-✅ open source · Python · ★ 75,369 · +513 stars today
-
-**What it is:** 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-
-**How to start:** open the repo and follow its README.
-
 ## [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
-✅ open source · TypeScript · ★ 16,205 · +490 stars today, +2852 this week
+✅ open source · TypeScript · ★ 16,605 · +2963 stars this week
 
 **What it is:** A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 
@@ -196,28 +52,102 @@ pip install cli-anything-hub
 Install all Stitch Design Skills from https://github.com/google-labs-code/stitch-skills for this coding agent (globally). Read the repository's README.md and use the recommended installation method for my platform, then check whether the Stitch MCP server is configured and guide me if any setup is still needed.
 ```
 
-## [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
-✅ open source · Python · ★ 18,071 · +365 stars today
+## [Niko1221/Strata](https://github.com/Niko1221/Strata)
+✅ open source · C++ · ★ 51,426 · +787 stars today
 
-**What it is:** The open-source agent for CI/CD reliability.
+**What it is:** Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+**How to start:** open the repo and follow its README.
+
+## [mattpocock/skills](https://github.com/mattpocock/skills)
+✅ open source · Shell · ★ 339,986 · +694 stars today
+
+**What it is:** Skills for Real Engineers. Straight from my .agents directory.
+
+**How to start:** open the repo and follow its README.
+
+## [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+✅ open source · n/a · ★ 133,984 · +687 stars today, +3289 this week
+
+**What it is:** A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+
+**How to start:** open the repo and follow its README.
+
+## [yc-software/qm](https://github.com/yc-software/qm)
+✅ open source · TypeScript · ★ 16,320 · +440 stars this week
+
+**What it is:** A multiplayer agent harness for teams. In Slack and on the web. Run it in your own cloud, with your own models and keys.
+
+**How to start:** open the repo and follow its README.
+
+## [thesysdev/openui](https://github.com/thesysdev/openui)
+✅ open source · TypeScript · ★ 17,658 · +231 stars today, +1386 this week
+
+**What it is:** OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces....
 
 **Quick start (from its README):**
 ```
-curl -fsSL https://install.opensre.com | bash -s -- -gh
+npx @openuidev/cli@latest create --name genui-chat-app
 ```
 
-## [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
-✅ open source · C++ · ★ 13,764 · +126 stars today
+## [unslothai/unsloth](https://github.com/unslothai/unsloth)
+✅ open source · Python · ★ 80,958 · +175 stars today
 
-**What it is:** OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+**What it is:** Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 **Quick start (from its README):**
 ```
-pip install -U openvino
+git clone https://github.com/unslothai/unsloth
+cd unsloth
+./install.sh --local
+unsloth studio -p 8888
+```
+
+## [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
+✅ open source · C++ · ★ 137,390 · +169 stars today
+
+**What it is:** v1.0.0 / ggml / ops / maintainer PRs%20sort%3Aupdated-desc) / dev stats / lib llama API / llama-server REST API
+
+**How to start:** open the repo and follow its README.
+
+## [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+✅ open source · TypeScript · ★ 60,774 · +158 stars today
+
+**What it is:** Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full powe...
+
+**Quick start (from its README):**
+```
+"args": ["-y", "chrome-devtools-mcp@latest", "--no-usage-statistics"]
+```
+
+## [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
+✅ open source · TypeScript · ★ 3,059 · +156 stars today
+
+**What it is:** Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+
+**How to start:** open the repo and follow its README.
+
+## [jundot/omlx](https://github.com/jundot/omlx)
+✅ open source · Python · ★ 24,308 · +75 stars today
+
+**What it is:** LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+
+**Quick start (from its README):**
+```
+Requires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5).
+
+> **Note on native custom kernels:** GLM-5.2, MiniMax M3, and Qwen3.5 need them.
+> Without them those families silently fall back to much slower generic paths --
+> for GLM-5.2 the fused DSA prefill is roughly 30x faster with the kernels
+> (measured 845 vs ~29 tok/s on an M3 Ultra), and the fallback also uses more
+> memory (#2137). `make install` builds them and checks that each one loads. That
+> needs full Xcode with the Metal toolchain (`xcodebuild -downloadComponent
+> MetalToolchain`); Command Line Tools alone do not provide it (`xcrun: error:
+> unable to find utility "metal"`). Without Xcode, use the official DMG, which
 ```
 
 ## [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
-⚠️ licence: NOASSERTION · Shell · ★ 11,011 · +402 stars today
+⚠️ licence: NOASSERTION · Shell · ★ 11,170 · +3284 stars this week
 
 **What it is:** Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
 
@@ -227,10 +157,34 @@ git clone https://github.com/mjmirza/app-store-compliance ~/repositories/app-sto
 bash ~/repositories/app-store-compliance/scripts/install.sh --tool all
 ```
 
+## [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
+⚠️ licence: NOASSERTION · Python · ★ 76,853 · +388 stars today
+
+**What it is:** Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+
+**Quick start (from its README):**
+```
+curl -fsSL "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh" | sh
+```
+
 ## [cursor/plugins](https://github.com/cursor/plugins)
-⚠️ licence: NONE · TypeScript · ★ 21,424 · +290 stars today
+⚠️ licence: NONE · TypeScript · ★ 21,770 · +276 stars today, +1667 this week
 
 **What it is:** Cursor plugin specification and official plugins
+
+**How to start:** open the repo and follow its README.
+
+## [Infisical/infisical](https://github.com/Infisical/infisical)
+⚠️ licence: NOASSERTION · TypeScript · ★ 31,586 · +66 stars today
+
+**What it is:** Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
+**How to start:** open the repo and follow its README.
+
+## [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)
+⚠️ licence: NONE · Python · ★ 2,286 · +7 stars today
+
+**What it is:** A guide on how to use the Figma MCP server
 
 **How to start:** open the repo and follow its README.
 
