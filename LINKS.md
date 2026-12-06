@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-05. Open-source repos only.
+Names and links only. Updated 2026-12-06. Open-source repos only.
 
 ## This hub
 
@@ -11,18 +11,18 @@ Names and links only. Updated 2026-12-05. Open-source repos only.
 ## Trending today
 
 - stablyai/orca: https://github.com/stablyai/orca
+- elementalsouls/Claude-BugHunter: https://github.com/elementalsouls/Claude-BugHunter
 - obra/superpowers: https://github.com/obra/superpowers
 - cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
+- VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
 - zhouxiaoka/autoclip: https://github.com/zhouxiaoka/autoclip
 - mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
 - google-labs-code/stitch-skills: https://github.com/google-labs-code/stitch-skills
 - Niko1221/Strata: https://github.com/Niko1221/Strata
-- mattpocock/skills: https://github.com/mattpocock/skills
-- VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
-- yc-software/qm: https://github.com/yc-software/qm
 - thesysdev/openui: https://github.com/thesysdev/openui
+- debpalash/VoiceStudio: https://github.com/debpalash/VoiceStudio
+- yc-software/qm: https://github.com/yc-software/qm
 - unslothai/unsloth: https://github.com/unslothai/unsloth
-- ggml-org/llama.cpp: https://github.com/ggml-org/llama.cpp
 - ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
 - ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
 - jundot/omlx: https://github.com/jundot/omlx
@@ -50,6 +50,7 @@ Names and links only. Updated 2026-12-05. Open-source repos only.
 - anthropics/claude-plugins-official: https://github.com/anthropics/claude-plugins-official
 - alirezarezvani/claude-skills: https://github.com/alirezarezvani/claude-skills
 - vercel-labs/skills: https://github.com/vercel-labs/skills
+- mattpocock/skills: https://github.com/mattpocock/skills
 - wshobson/agents: https://github.com/wshobson/agents
 - K-Dense-AI/scientific-agent-skills: https://github.com/K-Dense-AI/scientific-agent-skills
 - fcakyon/claude-codex-settings: https://github.com/fcakyon/claude-codex-settings
@@ -104,7 +105,6 @@ Names and links only. Updated 2026-12-05. Open-source repos only.
 ## Creator: voice and audio
 
 - KittenML/KittenTTS: https://github.com/KittenML/KittenTTS
-- debpalash/VoiceStudio: https://github.com/debpalash/VoiceStudio
 
 ## Creator: scheduling and comment-to-DM
 
