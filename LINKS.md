@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-06. Open-source repos only.
+Names and links only. Updated 2026-12-07. Open-source repos only.
 
 ## This hub
 
@@ -12,20 +12,21 @@ Names and links only. Updated 2026-12-06. Open-source repos only.
 
 - stablyai/orca: https://github.com/stablyai/orca
 - elementalsouls/Claude-BugHunter: https://github.com/elementalsouls/Claude-BugHunter
+- VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
 - obra/superpowers: https://github.com/obra/superpowers
 - cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
-- VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
-- zhouxiaoka/autoclip: https://github.com/zhouxiaoka/autoclip
 - mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
+- zhouxiaoka/autoclip: https://github.com/zhouxiaoka/autoclip
 - google-labs-code/stitch-skills: https://github.com/google-labs-code/stitch-skills
 - Niko1221/Strata: https://github.com/Niko1221/Strata
 - thesysdev/openui: https://github.com/thesysdev/openui
-- debpalash/VoiceStudio: https://github.com/debpalash/VoiceStudio
-- yc-software/qm: https://github.com/yc-software/qm
+- RinDig/icm-architect: https://github.com/RinDig/icm-architect
+- tt-a1i/archify: https://github.com/tt-a1i/archify
 - unslothai/unsloth: https://github.com/unslothai/unsloth
 - ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
-- ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
 - jundot/omlx: https://github.com/jundot/omlx
+- jackwener/OpenCLI: https://github.com/jackwener/OpenCLI
+- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
 
 ## Guides (use cases + how to)
 
@@ -105,6 +106,7 @@ Names and links only. Updated 2026-12-06. Open-source repos only.
 ## Creator: voice and audio
 
 - KittenML/KittenTTS: https://github.com/KittenML/KittenTTS
+- debpalash/VoiceStudio: https://github.com/debpalash/VoiceStudio
 
 ## Creator: scheduling and comment-to-DM
 
