@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-07. Open-source repos only.
+Names and links only. Updated 2026-12-08. Open-source repos only.
 
 ## This hub
 
@@ -11,22 +11,19 @@ Names and links only. Updated 2026-12-07. Open-source repos only.
 ## Trending today
 
 - stablyai/orca: https://github.com/stablyai/orca
-- elementalsouls/Claude-BugHunter: https://github.com/elementalsouls/Claude-BugHunter
 - VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
-- obra/superpowers: https://github.com/obra/superpowers
 - cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
 - mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
 - zhouxiaoka/autoclip: https://github.com/zhouxiaoka/autoclip
-- google-labs-code/stitch-skills: https://github.com/google-labs-code/stitch-skills
-- Niko1221/Strata: https://github.com/Niko1221/Strata
-- thesysdev/openui: https://github.com/thesysdev/openui
 - RinDig/icm-architect: https://github.com/RinDig/icm-architect
-- tt-a1i/archify: https://github.com/tt-a1i/archify
+- thesysdev/openui: https://github.com/thesysdev/openui
+- jundot/omlx: https://github.com/jundot/omlx
+- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
+- jackwener/OpenCLI: https://github.com/jackwener/OpenCLI
 - unslothai/unsloth: https://github.com/unslothai/unsloth
 - ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
-- jundot/omlx: https://github.com/jundot/omlx
-- jackwener/OpenCLI: https://github.com/jackwener/OpenCLI
-- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
+- rohitg00/ai-engineering-from-scratch: https://github.com/rohitg00/ai-engineering-from-scratch
+- ruvnet/ruflo: https://github.com/ruvnet/ruflo
 
 ## Guides (use cases + how to)
 
