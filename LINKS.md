@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-08. Open-source repos only.
+Names and links only. Updated 2026-12-09. Open-source repos only.
 
 ## This hub
 
@@ -11,19 +11,24 @@ Names and links only. Updated 2026-12-08. Open-source repos only.
 ## Trending today
 
 - stablyai/orca: https://github.com/stablyai/orca
+- Niko1221/Strata: https://github.com/Niko1221/Strata
 - VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
-- cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
-- mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
-- zhouxiaoka/autoclip: https://github.com/zhouxiaoka/autoclip
-- RinDig/icm-architect: https://github.com/RinDig/icm-architect
 - thesysdev/openui: https://github.com/thesysdev/openui
+- tt-a1i/archify: https://github.com/tt-a1i/archify
+- mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
+- kunkundi/crossdesk: https://github.com/kunkundi/crossdesk
+- hindsightai/hindsight: https://github.com/hindsightai/hindsight
+- ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
 - jundot/omlx: https://github.com/jundot/omlx
+- Asymptote-Labs/agent-beacon: https://github.com/Asymptote-Labs/agent-beacon
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
-- jackwener/OpenCLI: https://github.com/jackwener/OpenCLI
-- unslothai/unsloth: https://github.com/unslothai/unsloth
 - ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
-- rohitg00/ai-engineering-from-scratch: https://github.com/rohitg00/ai-engineering-from-scratch
 - ruvnet/ruflo: https://github.com/ruvnet/ruflo
+- PurpleDoubleD/locally-uncensored: https://github.com/PurpleDoubleD/locally-uncensored
+- langbot-app/LangBot: https://github.com/langbot-app/LangBot
+- unslothai/unsloth: https://github.com/unslothai/unsloth
+- ethanplusai/sellbird: https://github.com/ethanplusai/sellbird
+- XiaomingX/ai-money-maker-handbook: https://github.com/XiaomingX/ai-money-maker-handbook
 
 ## Guides (use cases + how to)
 
@@ -62,6 +67,7 @@ Names and links only. Updated 2026-12-08. Open-source repos only.
 - JuliusBrussee/caveman: https://github.com/JuliusBrussee/caveman
 - tirth8205/code-review-graph: https://github.com/tirth8205/code-review-graph
 - Egonex-AI/Understand-Anything: https://github.com/Egonex-AI/Understand-Anything
+- cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
 - heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
 - anomalyco/opencode: https://github.com/anomalyco/opencode
 - openai/codex-plugin-cc: https://github.com/openai/codex-plugin-cc
