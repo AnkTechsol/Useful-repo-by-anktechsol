@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-09. Open-source repos only.
+Names and links only. Updated 2026-12-10. Open-source repos only.
 
 ## This hub
 
@@ -15,20 +15,17 @@ Names and links only. Updated 2026-12-09. Open-source repos only.
 - VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
 - thesysdev/openui: https://github.com/thesysdev/openui
 - tt-a1i/archify: https://github.com/tt-a1i/archify
-- mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
-- kunkundi/crossdesk: https://github.com/kunkundi/crossdesk
+- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
 - hindsightai/hindsight: https://github.com/hindsightai/hindsight
+- unslothai/unsloth: https://github.com/unslothai/unsloth
+- XiaomingX/ai-money-maker-handbook: https://github.com/XiaomingX/ai-money-maker-handbook
 - ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
 - jundot/omlx: https://github.com/jundot/omlx
-- Asymptote-Labs/agent-beacon: https://github.com/Asymptote-Labs/agent-beacon
-- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
-- ChromeDevTools/chrome-devtools-mcp: https://github.com/ChromeDevTools/chrome-devtools-mcp
-- ruvnet/ruflo: https://github.com/ruvnet/ruflo
 - PurpleDoubleD/locally-uncensored: https://github.com/PurpleDoubleD/locally-uncensored
 - langbot-app/LangBot: https://github.com/langbot-app/LangBot
-- unslothai/unsloth: https://github.com/unslothai/unsloth
-- ethanplusai/sellbird: https://github.com/ethanplusai/sellbird
-- XiaomingX/ai-money-maker-handbook: https://github.com/XiaomingX/ai-money-maker-handbook
+- koala73/worldmonitor: https://github.com/koala73/worldmonitor
+- MiniMax-AI/minimax-code: https://github.com/MiniMax-AI/minimax-code
+- forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills
 
 ## Guides (use cases + how to)
 
