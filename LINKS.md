@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-10. Open-source repos only.
+Names and links only. Updated 2026-12-11. Open-source repos only.
 
 ## This hub
 
@@ -14,18 +14,24 @@ Names and links only. Updated 2026-12-10. Open-source repos only.
 - Niko1221/Strata: https://github.com/Niko1221/Strata
 - VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
 - thesysdev/openui: https://github.com/thesysdev/openui
-- tt-a1i/archify: https://github.com/tt-a1i/archify
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
-- hindsightai/hindsight: https://github.com/hindsightai/hindsight
 - unslothai/unsloth: https://github.com/unslothai/unsloth
-- XiaomingX/ai-money-maker-handbook: https://github.com/XiaomingX/ai-money-maker-handbook
-- ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
-- jundot/omlx: https://github.com/jundot/omlx
-- PurpleDoubleD/locally-uncensored: https://github.com/PurpleDoubleD/locally-uncensored
+- ethanplusai/sellbird: https://github.com/ethanplusai/sellbird
+- dmtrKovalenko/fframes: https://github.com/dmtrKovalenko/fframes
 - langbot-app/LangBot: https://github.com/langbot-app/LangBot
+- jackwener/OpenCLI: https://github.com/jackwener/OpenCLI
+- ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
+- XiaomingX/ai-money-maker-handbook: https://github.com/XiaomingX/ai-money-maker-handbook
+- hindsightai/hindsight: https://github.com/hindsightai/hindsight
+- jundot/omlx: https://github.com/jundot/omlx
 - koala73/worldmonitor: https://github.com/koala73/worldmonitor
+- DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
+- cloudflare/security-audit-skill: https://github.com/cloudflare/security-audit-skill
 - MiniMax-AI/minimax-code: https://github.com/MiniMax-AI/minimax-code
 - forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills
+- KKKKhazix/khazix-skills: https://github.com/KKKKhazix/khazix-skills
+- weave-os/router: https://github.com/weave-os/router
+- MervinPraison/PraisonAI: https://github.com/MervinPraison/PraisonAI
 
 ## Guides (use cases + how to)
 
