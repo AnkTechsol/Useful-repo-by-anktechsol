@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-12. Open-source repos only.
+Names and links only. Updated 2026-12-13. Open-source repos only.
 
 ## This hub
 
@@ -12,20 +12,23 @@ Names and links only. Updated 2026-12-12. Open-source repos only.
 
 - stablyai/orca: https://github.com/stablyai/orca
 - Niko1221/Strata: https://github.com/Niko1221/Strata
+- hindsightai/hindsight: https://github.com/hindsightai/hindsight
 - VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
 - thesysdev/openui: https://github.com/thesysdev/openui
+- tt-a1i/archify: https://github.com/tt-a1i/archify
+- langbot-app/LangBot: https://github.com/langbot-app/LangBot
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
 - PurpleDoubleD/locally-uncensored: https://github.com/PurpleDoubleD/locally-uncensored
 - unslothai/unsloth: https://github.com/unslothai/unsloth
-- ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
-- cloudflare/security-audit-skill: https://github.com/cloudflare/security-audit-skill
-- jundot/omlx: https://github.com/jundot/omlx
+- jackwener/OpenCLI: https://github.com/jackwener/OpenCLI
 - DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
-- BaaRai/ARTEX: https://github.com/BaaRai/ARTEX
-- langbot-app/LangBot: https://github.com/langbot-app/LangBot
+- jundot/omlx: https://github.com/jundot/omlx
+- cloudflare/security-audit-skill: https://github.com/cloudflare/security-audit-skill
 - koala73/worldmonitor: https://github.com/koala73/worldmonitor
-- weave-os/router: https://github.com/weave-os/router
-- CopilotKit/OpenBot: https://github.com/CopilotKit/OpenBot
+- abhinavxd/libredesk: https://github.com/abhinavxd/libredesk
+- AlexsJones/llmfit: https://github.com/AlexsJones/llmfit
+- KeygraphHQ/shannon: https://github.com/KeygraphHQ/shannon
+- MervinPraison/PraisonAI: https://github.com/MervinPraison/PraisonAI
 
 ## Guides (use cases + how to)
 
