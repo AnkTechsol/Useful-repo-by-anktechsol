@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-13. Open-source repos only.
+Names and links only. Updated 2026-12-14. Open-source repos only.
 
 ## This hub
 
@@ -13,22 +13,20 @@ Names and links only. Updated 2026-12-13. Open-source repos only.
 - stablyai/orca: https://github.com/stablyai/orca
 - Niko1221/Strata: https://github.com/Niko1221/Strata
 - hindsightai/hindsight: https://github.com/hindsightai/hindsight
-- VoltAgent/awesome-design-md: https://github.com/VoltAgent/awesome-design-md
-- thesysdev/openui: https://github.com/thesysdev/openui
 - tt-a1i/archify: https://github.com/tt-a1i/archify
 - langbot-app/LangBot: https://github.com/langbot-app/LangBot
+- thesysdev/openui: https://github.com/thesysdev/openui
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
 - PurpleDoubleD/locally-uncensored: https://github.com/PurpleDoubleD/locally-uncensored
 - unslothai/unsloth: https://github.com/unslothai/unsloth
-- jackwener/OpenCLI: https://github.com/jackwener/OpenCLI
-- DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
-- jundot/omlx: https://github.com/jundot/omlx
-- cloudflare/security-audit-skill: https://github.com/cloudflare/security-audit-skill
 - koala73/worldmonitor: https://github.com/koala73/worldmonitor
+- ethanplusai/sellbird: https://github.com/ethanplusai/sellbird
+- heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
 - abhinavxd/libredesk: https://github.com/abhinavxd/libredesk
-- AlexsJones/llmfit: https://github.com/AlexsJones/llmfit
 - KeygraphHQ/shannon: https://github.com/KeygraphHQ/shannon
-- MervinPraison/PraisonAI: https://github.com/MervinPraison/PraisonAI
+- AlexsJones/llmfit: https://github.com/AlexsJones/llmfit
+- forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills
+- openai/openai-cookbook: https://github.com/openai/openai-cookbook
 
 ## Guides (use cases + how to)
 
@@ -68,7 +66,6 @@ Names and links only. Updated 2026-12-13. Open-source repos only.
 - tirth8205/code-review-graph: https://github.com/tirth8205/code-review-graph
 - Egonex-AI/Understand-Anything: https://github.com/Egonex-AI/Understand-Anything
 - cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
-- heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
 - anomalyco/opencode: https://github.com/anomalyco/opencode
 - openai/codex-plugin-cc: https://github.com/openai/codex-plugin-cc
 - HKUDS/CLI-Anything: https://github.com/HKUDS/CLI-Anything
