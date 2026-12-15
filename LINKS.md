@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-14. Open-source repos only.
+Names and links only. Updated 2026-12-15. Open-source repos only.
 
 ## This hub
 
@@ -11,22 +11,20 @@ Names and links only. Updated 2026-12-14. Open-source repos only.
 ## Trending today
 
 - stablyai/orca: https://github.com/stablyai/orca
-- Niko1221/Strata: https://github.com/Niko1221/Strata
 - hindsightai/hindsight: https://github.com/hindsightai/hindsight
+- Niko1221/Strata: https://github.com/Niko1221/Strata
+- DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
 - tt-a1i/archify: https://github.com/tt-a1i/archify
 - langbot-app/LangBot: https://github.com/langbot-app/LangBot
-- thesysdev/openui: https://github.com/thesysdev/openui
-- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
+- RinDig/icm-architect: https://github.com/RinDig/icm-architect
 - PurpleDoubleD/locally-uncensored: https://github.com/PurpleDoubleD/locally-uncensored
-- unslothai/unsloth: https://github.com/unslothai/unsloth
-- koala73/worldmonitor: https://github.com/koala73/worldmonitor
-- ethanplusai/sellbird: https://github.com/ethanplusai/sellbird
 - heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
-- abhinavxd/libredesk: https://github.com/abhinavxd/libredesk
-- KeygraphHQ/shannon: https://github.com/KeygraphHQ/shannon
-- AlexsJones/llmfit: https://github.com/AlexsJones/llmfit
+- koala73/worldmonitor: https://github.com/koala73/worldmonitor
+- unslothai/unsloth: https://github.com/unslothai/unsloth
+- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
+- mattpocock/skills: https://github.com/mattpocock/skills
+- obra/superpowers: https://github.com/obra/superpowers
 - forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills
-- openai/openai-cookbook: https://github.com/openai/openai-cookbook
 
 ## Guides (use cases + how to)
 
@@ -51,7 +49,6 @@ Names and links only. Updated 2026-12-14. Open-source repos only.
 - anthropics/claude-plugins-official: https://github.com/anthropics/claude-plugins-official
 - alirezarezvani/claude-skills: https://github.com/alirezarezvani/claude-skills
 - vercel-labs/skills: https://github.com/vercel-labs/skills
-- mattpocock/skills: https://github.com/mattpocock/skills
 - wshobson/agents: https://github.com/wshobson/agents
 - K-Dense-AI/scientific-agent-skills: https://github.com/K-Dense-AI/scientific-agent-skills
 - fcakyon/claude-codex-settings: https://github.com/fcakyon/claude-codex-settings
