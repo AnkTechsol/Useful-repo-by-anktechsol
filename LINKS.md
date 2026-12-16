@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-15. Open-source repos only.
+Names and links only. Updated 2026-12-16. Open-source repos only.
 
 ## This hub
 
@@ -12,19 +12,21 @@ Names and links only. Updated 2026-12-15. Open-source repos only.
 
 - stablyai/orca: https://github.com/stablyai/orca
 - hindsightai/hindsight: https://github.com/hindsightai/hindsight
-- Niko1221/Strata: https://github.com/Niko1221/Strata
 - DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
-- tt-a1i/archify: https://github.com/tt-a1i/archify
 - langbot-app/LangBot: https://github.com/langbot-app/LangBot
-- RinDig/icm-architect: https://github.com/RinDig/icm-architect
-- PurpleDoubleD/locally-uncensored: https://github.com/PurpleDoubleD/locally-uncensored
-- heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
 - koala73/worldmonitor: https://github.com/koala73/worldmonitor
-- unslothai/unsloth: https://github.com/unslothai/unsloth
+- RinDig/icm-architect: https://github.com/RinDig/icm-architect
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
+- heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
 - mattpocock/skills: https://github.com/mattpocock/skills
-- obra/superpowers: https://github.com/obra/superpowers
+- MiniMax-AI/minimax-code: https://github.com/MiniMax-AI/minimax-code
+- KKKKhazix/khazix-skills: https://github.com/KKKKhazix/khazix-skills
+- ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
+- Zaneris/passenger: https://github.com/Zaneris/passenger
 - forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills
+- jamwithai/production-agentic-rag-course: https://github.com/jamwithai/production-agentic-rag-course
+- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
+- vllm-project/vllm-ascend: https://github.com/vllm-project/vllm-ascend
 
 ## Guides (use cases + how to)
 
