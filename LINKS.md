@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-16. Open-source repos only.
+Names and links only. Updated 2026-12-17. Open-source repos only.
 
 ## This hub
 
@@ -14,18 +14,19 @@ Names and links only. Updated 2026-12-16. Open-source repos only.
 - hindsightai/hindsight: https://github.com/hindsightai/hindsight
 - DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
 - langbot-app/LangBot: https://github.com/langbot-app/LangBot
+- PurpleDoubleD/locally-uncensored: https://github.com/PurpleDoubleD/locally-uncensored
 - koala73/worldmonitor: https://github.com/koala73/worldmonitor
-- RinDig/icm-architect: https://github.com/RinDig/icm-architect
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
+- RinDig/icm-architect: https://github.com/RinDig/icm-architect
 - heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
 - mattpocock/skills: https://github.com/mattpocock/skills
-- MiniMax-AI/minimax-code: https://github.com/MiniMax-AI/minimax-code
 - KKKKhazix/khazix-skills: https://github.com/KKKKhazix/khazix-skills
+- MiniMax-AI/minimax-code: https://github.com/MiniMax-AI/minimax-code
 - ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
+- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
 - Zaneris/passenger: https://github.com/Zaneris/passenger
 - forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills
 - jamwithai/production-agentic-rag-course: https://github.com/jamwithai/production-agentic-rag-course
-- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
 - vllm-project/vllm-ascend: https://github.com/vllm-project/vllm-ascend
 
 ## Guides (use cases + how to)
