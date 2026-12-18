@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-17. Open-source repos only.
+Names and links only. Updated 2026-12-18. Open-source repos only.
 
 ## This hub
 
@@ -10,24 +10,19 @@ Names and links only. Updated 2026-12-17. Open-source repos only.
 
 ## Trending today
 
-- stablyai/orca: https://github.com/stablyai/orca
-- hindsightai/hindsight: https://github.com/hindsightai/hindsight
 - DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
+- hindsightai/hindsight: https://github.com/hindsightai/hindsight
 - langbot-app/LangBot: https://github.com/langbot-app/LangBot
-- PurpleDoubleD/locally-uncensored: https://github.com/PurpleDoubleD/locally-uncensored
 - koala73/worldmonitor: https://github.com/koala73/worldmonitor
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
-- RinDig/icm-architect: https://github.com/RinDig/icm-architect
-- heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
 - mattpocock/skills: https://github.com/mattpocock/skills
+- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
 - KKKKhazix/khazix-skills: https://github.com/KKKKhazix/khazix-skills
 - MiniMax-AI/minimax-code: https://github.com/MiniMax-AI/minimax-code
-- ArnasDon/wacrm: https://github.com/ArnasDon/wacrm
-- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
-- Zaneris/passenger: https://github.com/Zaneris/passenger
+- obra/superpowers: https://github.com/obra/superpowers
 - forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills
-- jamwithai/production-agentic-rag-course: https://github.com/jamwithai/production-agentic-rag-course
-- vllm-project/vllm-ascend: https://github.com/vllm-project/vllm-ascend
+- Zaneris/passenger: https://github.com/Zaneris/passenger
+- google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
 
 ## Guides (use cases + how to)
 
@@ -66,6 +61,7 @@ Names and links only. Updated 2026-12-17. Open-source repos only.
 - tirth8205/code-review-graph: https://github.com/tirth8205/code-review-graph
 - Egonex-AI/Understand-Anything: https://github.com/Egonex-AI/Understand-Anything
 - cathrynlavery/diagram-design: https://github.com/cathrynlavery/diagram-design
+- heygen-com/hyperframes: https://github.com/heygen-com/hyperframes
 - anomalyco/opencode: https://github.com/anomalyco/opencode
 - openai/codex-plugin-cc: https://github.com/openai/codex-plugin-cc
 - HKUDS/CLI-Anything: https://github.com/HKUDS/CLI-Anything
