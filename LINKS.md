@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-18. Open-source repos only.
+Names and links only. Updated 2026-12-19. Open-source repos only.
 
 ## This hub
 
@@ -10,19 +10,19 @@ Names and links only. Updated 2026-12-18. Open-source repos only.
 
 ## Trending today
 
-- DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
-- hindsightai/hindsight: https://github.com/hindsightai/hindsight
+- stablyai/orca: https://github.com/stablyai/orca
 - langbot-app/LangBot: https://github.com/langbot-app/LangBot
 - koala73/worldmonitor: https://github.com/koala73/worldmonitor
-- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
+- jesdga95/basalt: https://github.com/jesdga95/basalt
 - mattpocock/skills: https://github.com/mattpocock/skills
 - shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
-- KKKKhazix/khazix-skills: https://github.com/KKKKhazix/khazix-skills
-- MiniMax-AI/minimax-code: https://github.com/MiniMax-AI/minimax-code
-- obra/superpowers: https://github.com/obra/superpowers
-- forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills
-- Zaneris/passenger: https://github.com/Zaneris/passenger
 - google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
+- obra/superpowers: https://github.com/obra/superpowers
+- Leonxlnx/cinetic: https://github.com/Leonxlnx/cinetic
+- unitycatalog/unitycatalog: https://github.com/unitycatalog/unitycatalog
+- NVIDIA/physicsnemo: https://github.com/NVIDIA/physicsnemo
+- fastrepl/anarlog: https://github.com/fastrepl/anarlog
+- vllm-project/vllm-ascend: https://github.com/vllm-project/vllm-ascend
 
 ## Guides (use cases + how to)
 
