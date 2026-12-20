@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-19. Open-source repos only.
+Names and links only. Updated 2026-12-20. Open-source repos only.
 
 ## This hub
 
@@ -11,18 +11,20 @@ Names and links only. Updated 2026-12-19. Open-source repos only.
 ## Trending today
 
 - stablyai/orca: https://github.com/stablyai/orca
-- langbot-app/LangBot: https://github.com/langbot-app/LangBot
-- koala73/worldmonitor: https://github.com/koala73/worldmonitor
-- jesdga95/basalt: https://github.com/jesdga95/basalt
-- mattpocock/skills: https://github.com/mattpocock/skills
+- DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
 - shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
-- google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
-- obra/superpowers: https://github.com/obra/superpowers
+- koala73/worldmonitor: https://github.com/koala73/worldmonitor
+- langbot-app/LangBot: https://github.com/langbot-app/LangBot
+- jesdga95/basalt: https://github.com/jesdga95/basalt
 - Leonxlnx/cinetic: https://github.com/Leonxlnx/cinetic
-- unitycatalog/unitycatalog: https://github.com/unitycatalog/unitycatalog
-- NVIDIA/physicsnemo: https://github.com/NVIDIA/physicsnemo
+- mattpocock/skills: https://github.com/mattpocock/skills
 - fastrepl/anarlog: https://github.com/fastrepl/anarlog
-- vllm-project/vllm-ascend: https://github.com/vllm-project/vllm-ascend
+- google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
+- NVIDIA/physicsnemo: https://github.com/NVIDIA/physicsnemo
+- 0x4m4/hexstrike-ai: https://github.com/0x4m4/hexstrike-ai
+- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
+- HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
+- HiveForensics-AI/knolo-core: https://github.com/HiveForensics-AI/knolo-core
 
 ## Guides (use cases + how to)
 
