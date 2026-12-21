@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-20. Open-source repos only.
+Names and links only. Updated 2026-12-21. Open-source repos only.
 
 ## This hub
 
@@ -10,21 +10,24 @@ Names and links only. Updated 2026-12-20. Open-source repos only.
 
 ## Trending today
 
-- stablyai/orca: https://github.com/stablyai/orca
-- DietrichGebert/ponytail: https://github.com/DietrichGebert/ponytail
-- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
-- koala73/worldmonitor: https://github.com/koala73/worldmonitor
-- langbot-app/LangBot: https://github.com/langbot-app/LangBot
-- jesdga95/basalt: https://github.com/jesdga95/basalt
-- Leonxlnx/cinetic: https://github.com/Leonxlnx/cinetic
 - mattpocock/skills: https://github.com/mattpocock/skills
-- fastrepl/anarlog: https://github.com/fastrepl/anarlog
+- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
 - google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
-- NVIDIA/physicsnemo: https://github.com/NVIDIA/physicsnemo
-- 0x4m4/hexstrike-ai: https://github.com/0x4m4/hexstrike-ai
-- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
+- Leonxlnx/cinetic: https://github.com/Leonxlnx/cinetic
+- debpalash/VoiceStudio: https://github.com/debpalash/VoiceStudio
 - HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
+- NVIDIA/garak: https://github.com/NVIDIA/garak
+- affaan-m/ECC: https://github.com/affaan-m/ECC
+- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
+- fastrepl/anarlog: https://github.com/fastrepl/anarlog
+- openhackai/OpenHack: https://github.com/openhackai/OpenHack
+- MengTo/Skills: https://github.com/MengTo/Skills
 - HiveForensics-AI/knolo-core: https://github.com/HiveForensics-AI/knolo-core
+- 1jehuang/jcode: https://github.com/1jehuang/jcode
+- HuskerMinion/techo5: https://github.com/HuskerMinion/techo5
+- ZhuLinsen/daily_stock_analysis: https://github.com/ZhuLinsen/daily_stock_analysis
+- scenario-labs/skills: https://github.com/scenario-labs/skills
+- deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
 
 ## Guides (use cases + how to)
 
@@ -104,7 +107,6 @@ Names and links only. Updated 2026-12-20. Open-source repos only.
 ## Creator: voice and audio
 
 - KittenML/KittenTTS: https://github.com/KittenML/KittenTTS
-- debpalash/VoiceStudio: https://github.com/debpalash/VoiceStudio
 
 ## Creator: scheduling and comment-to-DM
 
