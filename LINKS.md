@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-21. Open-source repos only.
+Names and links only. Updated 2026-12-22. Open-source repos only.
 
 ## This hub
 
@@ -10,24 +10,25 @@ Names and links only. Updated 2026-12-21. Open-source repos only.
 
 ## Trending today
 
+- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
 - mattpocock/skills: https://github.com/mattpocock/skills
 - shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
 - google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
 - Leonxlnx/cinetic: https://github.com/Leonxlnx/cinetic
 - debpalash/VoiceStudio: https://github.com/debpalash/VoiceStudio
-- HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
+- openhackai/OpenHack: https://github.com/openhackai/OpenHack
+- fastrepl/anarlog: https://github.com/fastrepl/anarlog
+- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
 - NVIDIA/garak: https://github.com/NVIDIA/garak
 - affaan-m/ECC: https://github.com/affaan-m/ECC
-- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
-- fastrepl/anarlog: https://github.com/fastrepl/anarlog
-- openhackai/OpenHack: https://github.com/openhackai/OpenHack
 - MengTo/Skills: https://github.com/MengTo/Skills
 - HiveForensics-AI/knolo-core: https://github.com/HiveForensics-AI/knolo-core
 - 1jehuang/jcode: https://github.com/1jehuang/jcode
+- deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
+- HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
 - HuskerMinion/techo5: https://github.com/HuskerMinion/techo5
 - ZhuLinsen/daily_stock_analysis: https://github.com/ZhuLinsen/daily_stock_analysis
 - scenario-labs/skills: https://github.com/scenario-labs/skills
-- deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
 
 ## Guides (use cases + how to)
 
