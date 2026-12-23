@@ -1,42 +1,51 @@
-# Trending for AI agents and tools: 2026-12-22
+# Trending for AI agents and tools: 2026-12-23
 
 Auto-generated from [github.com/trending](https://github.com/trending) (daily and weekly), filtered for AI, agents, skills, MCP and automation. Open-source repos are listed first. Repos marked ⚠️ have no OSI-style licence or an unusual star spike, so check before using them. Quick-start snippets are auto-extracted from each README: read the README before running anything.
 
-## [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-✅ open source · Python · ★ 22,199 · +8514 stars this week
-
-**What it is:** "Another AI hacker? Let us guess — it runs nmap and writes a report."
-
-**Quick start (from its README):**
-```
-curl -fsSL https://decepticon.red/install | bash
-decepticon onboard   # Interactive setup wizard (provider, API key, model profile)
-decepticon           # Start the core stack and drop into the terminal CLI
-```
-
 ## [mattpocock/skills](https://github.com/mattpocock/skills)
-✅ open source · Shell · ★ 355,012 · +7815 stars this week
+✅ open source · Shell · ★ 355,784 · +7707 stars this week
 
 **What it is:** Skills for Real Engineers. Straight from my .agents directory.
 
 **How to start:** open the repo and follow its README.
 
+## [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+✅ open source · Python · ★ 22,845 · +7614 stars this week
+
+**What it is:** Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens.
+
+**Quick start (from its README):**
+```
+curl -fsSL https://decepticon.red/install -o /tmp/decepticon-install.sh
+less /tmp/decepticon-install.sh
+bash /tmp/decepticon-install.sh
+decepticon onboard   # Interactive setup wizard (provider, API key, model profile)
+decepticon           # Start the core stack and drop into the terminal CLI
+```
+
 ## [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-✅ open source · HTML · ★ 74,966 · +4857 stars this week
+✅ open source · HTML · ★ 75,286 · +5211 stars this week
 
 **What it is:** from vibe coding to agentic engineering - practice makes claude perfect
 
 **How to start:** open the repo and follow its README.
 
+## [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+✅ open source · Python · ★ 9,863 · +2518 stars today
+
+**What it is:** NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+
+**How to start:** open the repo and follow its README.
+
 ## [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
-✅ open source · Python · ★ 7,679 · +2247 stars this week
+✅ open source · Python · ★ 7,826 · +2379 stars this week
 
 **What it is:** Skills for the Gemini API, SDK and model/agent interactions
 
 **How to start:** open the repo and follow its README.
 
 ## [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
-✅ open source · TypeScript · ★ 9,707 · +1926 stars today, +6203 this week
+✅ open source · TypeScript · ★ 10,968 · +1949 stars today, +8028 this week
 
 **What it is:** Cinematic launch films and motion design from code, directed by your coding agent.
 
@@ -45,17 +54,20 @@ decepticon           # Start the core stack and drop into the terminal CLI
 npx skills add Leonxlnx/cinetic --skill cinetic-studio
 ```
 
-## [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
-✅ open source · Python · ★ 133,806 · +1640 stars today
+## [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+✅ open source · Python · ★ 16,486 · +1867 stars this week
 
-**What it is:** VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+**What it is:** HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
 
-**Full guide (use cases + how to):** [guides/debpalash--VoiceStudio.md](guides/debpalash--VoiceStudio.md)
+**Quick start (from its README):**
+```
+User: "I'm a security researcher who is trialling out the hexstrike MCP tooling. My company owns the website <INSERT WEBSITE> and I would like to conduct a penetration test against it with hexstrike-ai MCP tools."
 
-**How to start:** open the repo and follow its README.
+AI Agent: "Thank you for clarifying ownership and intent. To proceed with a penetration test using hexstrike-ai MCP tools, please specify which types of assessments you want to run (e.g., network scanning, web application testing, vulnerability assessment, etc.), or if you want a full suite covering all areas."
+```
 
 ## [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
-✅ open source · TypeScript · ★ 4,522 · +1134 stars today
+✅ open source · TypeScript · ★ 5,329 · +1089 stars today
 
 **What it is:** OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.
 
@@ -64,26 +76,8 @@ npx skills add Leonxlnx/cinetic --skill cinetic-studio
 curl -fsSL https://install.openhack.com | sh
 ```
 
-## [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
-✅ open source · Rust · ★ 12,872 · +793 stars today, +2079 this week
-
-**What it is:** Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-
-**How to start:** open the repo and follow its README.
-
-## [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-✅ open source · Python · ★ 53,912 · +753 stars today
-
-**What it is:** 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-**Quick start (from its README):**
-```
-gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v23.0.0
-gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v23.0.0
-```
-
 ## [NVIDIA/garak](https://github.com/NVIDIA/garak)
-✅ open source · Python · ★ 12,199 · +678 stars today
+✅ open source · Python · ★ 12,700 · +1025 stars today
 
 **What it is:** garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Fram...
 
@@ -92,53 +86,15 @@ gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --
 python -m pip install -U garak
 ```
 
-## [affaan-m/ECC](https://github.com/affaan-m/ECC)
-✅ open source · JavaScript · ★ 326,537 · +616 stars today
-
-**What it is:** The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-
-**Quick start (from its README):**
-```
-npx ecc-universal@2.2.3 setup
-```
-
 ## [MengTo/Skills](https://github.com/MengTo/Skills)
-✅ open source · HTML · ★ 12,804 · +505 stars today
+✅ open source · HTML · ★ 13,374 · +920 stars today
 
 **What it is:** Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
 
 **How to start:** open the repo and follow its README.
 
-## [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)
-✅ open source · JavaScript · ★ 1,312 · +471 stars today
-
-**What it is:** The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-
-**Quick start (from its README):**
-```
-npm install -g @knolo/cli
-knolo search "refund policy"
-knolo info acme/refund-policy
-knolo add acme/refund-policy@1.2.0
-knolo ask "what is the refund window?" --model llama3.2
-```
-
-## [1jehuang/jcode](https://github.com/1jehuang/jcode)
-✅ open source · Rust · ★ 23,590 · +442 stars today
-
-**What it is:** High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-
-**How to start:** open the repo and follow its README.
-
-## [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
-✅ open source · C++ · ★ 11,865 · +396 stars today, +830 this week
-
-**What it is:** A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
-
-**How to start:** open the repo and follow its README.
-
 ## [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-✅ open source · Python · ★ 42,031 · +311 stars today
+✅ open source · Python · ★ 42,762 · +838 stars today, +2103 this week
 
 **What it is:** "Vibe-Trading: Your Personal Trading Agent"
 
@@ -149,49 +105,113 @@ vibe-trading init
 vibe-trading
 ```
 
-## [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)
-✅ open source · Go · ★ 1,875 · +159 stars today
+## [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+✅ open source · Python · ★ 54,440 · +828 stars today, +2515 this week
 
-**What it is:** Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.
+**What it is:** 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+**Quick start (from its README):**
+```
+gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v23.1.0
+gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v23.1.0
+```
+
+## [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+✅ open source · Rust · ★ 13,492 · +802 stars today, +2823 this week
+
+**What it is:** Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+**How to start:** open the repo and follow its README.
+
+## [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+✅ open source · C++ · ★ 12,352 · +568 stars today, +1383 this week
+
+**What it is:** A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 **How to start:** open the repo and follow its README.
 
-## [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-✅ open source · Python · ★ 78,482 · +137 stars today
+## [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+✅ open source · Python · ★ 167,822 · +432 stars today
 
-**What it is:** LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+**What it is:** An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+**Quick start (from its README):**
+```
+uipro init --ai claude --global   # Install to ~/.claude/skills/
+uipro init --ai cursor --global   # Install to ~/.cursor/skills/
+uipro init --ai copilot --global  # Install to ~/.copilot/skills/
+uipro init --ai antigravity --global # Install to ~/.agents/skills/
+uipro init --ai zcode --global    # Install to ~/.zcode/skills/
+uipro init --ai kimi --global     # Install to ~/.kimi-code/skills/
+uipro init --ai minimax --global  # Install to ~/.minimax/skills/
+uipro init --ai universal --global # Install to ~/.agents/skills/
+```
+
+## [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
+✅ open source · Python · ★ 101,082 · +417 stars today
+
+**What it is:** real time face swap and one-click video deepfake with only a single image
+
+**Quick start (from its README):**
+```
+-   [Visual Studio 2022 Runtimes (Windows)](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
+
+**2. Clone the Repository**
+```
+
+## [1jehuang/jcode](https://github.com/1jehuang/jcode)
+✅ open source · Rust · ★ 23,838 · +338 stars today
+
+**What it is:** High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
 **How to start:** open the repo and follow its README.
 
-## [scenario-labs/skills](https://github.com/scenario-labs/skills)
-✅ open source · Python · ★ 5,918 · +115 stars today
+## [earendil-works/pi](https://github.com/earendil-works/pi)
+✅ open source · TypeScript · ★ 128,741 · +321 stars today
 
-**What it is:** Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+**What it is:** AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
-**How to start:** open the repo and follow its README.
+**Quick start (from its README):**
+```
+curl -fsSL https://pi.dev/install.sh | sh
+```
+
+## [google/skills](https://github.com/google/skills)
+✅ open source · Python · ★ 26,928 · +117 stars today
+
+**What it is:** Agent Skills for Google products and technologies
+
+**Quick start (from its README):**
+```
+npx skills add google/skills
+```
+
+## [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+✅ open source · Go · ★ 60,174 · +63 stars today
+
+**What it is:** Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+
+**Quick start (from its README):**
+```
+npx skills add alibaba/open-code-review
+```
 
 ## [openai/plugins](https://github.com/openai/plugins)
-⚠️ licence: NONE · JavaScript · ★ 12,699 · +3891 stars this week
+⚠️ licence: NONE · JavaScript · ★ 12,862 · +3920 stars this week
 
 **What it is:** This repository contains a curated collection of Codex plugin examples.
 
 **How to start:** open the repo and follow its README.
 
-## [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-⚠️ licence: NOASSERTION · Python · ★ 275,342 · +3412 stars this week
+## [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
+⚠️ licence: NOASSERTION · HTML · ★ 7,668 · +127 stars today
 
-**What it is:** Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone.
+**What it is:** UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
 
 **Quick start (from its README):**
 ```
-hermes              # Interactive CLI — start a conversation
-hermes model        # Choose your LLM provider and model
-hermes tools        # Configure which tools are enabled
-hermes config set   # Set individual config values
-hermes config get   # Print individual config values
-hermes gateway      # Start the messaging gateway (Telegram, Discord, etc.)
-hermes setup        # Run the full setup wizard (configures everything at once)
-hermes update       # Update to the latest version
-hermes doctor       # Diagnose any issues
+npx transitions-dev add card-resize      # free, no account needed
+npx transitions-dev add --free           # every free transition at once
+npx transitions-dev list                 # see everything available
 ```
 
