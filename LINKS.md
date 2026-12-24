@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-23. Open-source repos only.
+Names and links only. Updated 2026-12-24. Open-source repos only.
 
 ## This hub
 
@@ -13,23 +13,21 @@ Names and links only. Updated 2026-12-23. Open-source repos only.
 - mattpocock/skills: https://github.com/mattpocock/skills
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
 - shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
-- NVIDIA/NOCA: https://github.com/NVIDIA/NOCA
-- google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
-- Leonxlnx/cinetic: https://github.com/Leonxlnx/cinetic
-- 0x4m4/hexstrike-ai: https://github.com/0x4m4/hexstrike-ai
-- openhackai/OpenHack: https://github.com/openhackai/OpenHack
-- NVIDIA/garak: https://github.com/NVIDIA/garak
-- MengTo/Skills: https://github.com/MengTo/Skills
-- HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
-- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
 - fastrepl/anarlog: https://github.com/fastrepl/anarlog
+- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
+- NVIDIA/NOCA: https://github.com/NVIDIA/NOCA
+- HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
+- google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
+- 0x4m4/hexstrike-ai: https://github.com/0x4m4/hexstrike-ai
 - deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
 - nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- hacksider/Deep-Live-Cam: https://github.com/hacksider/Deep-Live-Cam
-- 1jehuang/jcode: https://github.com/1jehuang/jcode
+- kalil0321/reverse-api-engineer: https://github.com/kalil0321/reverse-api-engineer
+- ruvnet/RuView: https://github.com/ruvnet/RuView
 - earendil-works/pi: https://github.com/earendil-works/pi
-- google/skills: https://github.com/google/skills
 - alibaba/open-code-review: https://github.com/alibaba/open-code-review
+- vllm-project/vllm: https://github.com/vllm-project/vllm
+- appwrite/appwrite: https://github.com/appwrite/appwrite
+- mlflow/mlflow: https://github.com/mlflow/mlflow
 
 ## Guides (use cases + how to)
 

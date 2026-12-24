@@ -1,16 +1,26 @@
-# Trending for AI agents and tools: 2026-12-23
+# Trending for AI agents and tools: 2026-12-24
 
 Auto-generated from [github.com/trending](https://github.com/trending) (daily and weekly), filtered for AI, agents, skills, MCP and automation. Open-source repos are listed first. Repos marked ⚠️ have no OSI-style licence or an unusual star spike, so check before using them. Quick-start snippets are auto-extracted from each README: read the README before running anything.
 
+## [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+✅ open source · ⚠️ unusual star spike, verify before trusting · TypeScript · ★ 11,973 · +9219 stars this week
+
+**What it is:** Cinematic launch films and motion design from code, directed by your coding agent.
+
+**Quick start (from its README):**
+```
+npx skills add Leonxlnx/cinetic --skill cinetic-studio
+```
+
 ## [mattpocock/skills](https://github.com/mattpocock/skills)
-✅ open source · Shell · ★ 355,784 · +7707 stars this week
+✅ open source · Shell · ★ 356,549 · +7195 stars this week
 
 **What it is:** Skills for Real Engineers. Straight from my .agents directory.
 
 **How to start:** open the repo and follow its README.
 
 ## [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-✅ open source · Python · ★ 22,845 · +7614 stars this week
+✅ open source · Python · ★ 23,352 · +5794 stars this week
 
 **What it is:** Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens.
 
@@ -24,77 +34,39 @@ decepticon           # Start the core stack and drop into the terminal CLI
 ```
 
 ## [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-✅ open source · HTML · ★ 75,286 · +5211 stars this week
+✅ open source · HTML · ★ 75,560 · +4733 stars this week
 
 **What it is:** from vibe coding to agentic engineering - practice makes claude perfect
 
 **How to start:** open the repo and follow its README.
 
+## [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+✅ open source · Rust · ★ 13,886 · +3416 stars this week
+
+**What it is:** Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+**How to start:** open the repo and follow its README.
+
+## [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+✅ open source · Python · ★ 54,810 · +2983 stars this week
+
+**What it is:** 3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+
+**Quick start (from its README):**
+```
+gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v23.2.0
+gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v23.2.0
+```
+
 ## [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-✅ open source · Python · ★ 9,863 · +2518 stars today
+✅ open source · Python · ★ 11,603 · +2957 stars today
 
 **What it is:** NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 
 **How to start:** open the repo and follow its README.
 
-## [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
-✅ open source · Python · ★ 7,826 · +2379 stars this week
-
-**What it is:** Skills for the Gemini API, SDK and model/agent interactions
-
-**How to start:** open the repo and follow its README.
-
-## [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
-✅ open source · TypeScript · ★ 10,968 · +1949 stars today, +8028 this week
-
-**What it is:** Cinematic launch films and motion design from code, directed by your coding agent.
-
-**Quick start (from its README):**
-```
-npx skills add Leonxlnx/cinetic --skill cinetic-studio
-```
-
-## [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
-✅ open source · Python · ★ 16,486 · +1867 stars this week
-
-**What it is:** HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
-
-**Quick start (from its README):**
-```
-User: "I'm a security researcher who is trialling out the hexstrike MCP tooling. My company owns the website <INSERT WEBSITE> and I would like to conduct a penetration test against it with hexstrike-ai MCP tools."
-
-AI Agent: "Thank you for clarifying ownership and intent. To proceed with a penetration test using hexstrike-ai MCP tools, please specify which types of assessments you want to run (e.g., network scanning, web application testing, vulnerability assessment, etc.), or if you want a full suite covering all areas."
-```
-
-## [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
-✅ open source · TypeScript · ★ 5,329 · +1089 stars today
-
-**What it is:** OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.
-
-**Quick start (from its README):**
-```
-curl -fsSL https://install.openhack.com | sh
-```
-
-## [NVIDIA/garak](https://github.com/NVIDIA/garak)
-✅ open source · Python · ★ 12,700 · +1025 stars today
-
-**What it is:** garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Fram...
-
-**Quick start (from its README):**
-```
-python -m pip install -U garak
-```
-
-## [MengTo/Skills](https://github.com/MengTo/Skills)
-✅ open source · HTML · ★ 13,374 · +920 stars today
-
-**What it is:** Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-
-**How to start:** open the repo and follow its README.
-
 ## [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-✅ open source · Python · ★ 42,762 · +838 stars today, +2103 this week
+✅ open source · Python · ★ 43,270 · +2785 stars this week
 
 **What it is:** "Vibe-Trading: Your Personal Trading Agent"
 
@@ -105,33 +77,34 @@ vibe-trading init
 vibe-trading
 ```
 
-## [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-✅ open source · Python · ★ 54,440 · +828 stars today, +2515 this week
+## [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+✅ open source · Python · ★ 7,971 · +2498 stars this week
 
-**What it is:** 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-**Quick start (from its README):**
-```
-gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v23.1.0
-gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v23.1.0
-```
-
-## [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
-✅ open source · Rust · ★ 13,492 · +802 stars today, +2823 this week
-
-**What it is:** Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+**What it is:** Skills for the Gemini API, SDK and model/agent interactions
 
 **How to start:** open the repo and follow its README.
 
+## [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+✅ open source · Python · ★ 16,622 · +2008 stars this week
+
+**What it is:** HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+
+**Quick start (from its README):**
+```
+User: "I'm a security researcher who is trialling out the hexstrike MCP tooling. My company owns the website <INSERT WEBSITE> and I would like to conduct a penetration test against it with hexstrike-ai MCP tools."
+
+AI Agent: "Thank you for clarifying ownership and intent. To proceed with a penetration test using hexstrike-ai MCP tools, please specify which types of assessments you want to run (e.g., network scanning, web application testing, vulnerability assessment, etc.), or if you want a full suite covering all areas."
+```
+
 ## [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
-✅ open source · C++ · ★ 12,352 · +568 stars today, +1383 this week
+✅ open source · C++ · ★ 12,629 · +1847 stars this week
 
 **What it is:** A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 **How to start:** open the repo and follow its README.
 
 ## [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-✅ open source · Python · ★ 167,822 · +432 stars today
+✅ open source · Python · ★ 169,061 · +1249 stars today
 
 **What it is:** An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
@@ -147,27 +120,25 @@ uipro init --ai minimax --global  # Install to ~/.minimax/skills/
 uipro init --ai universal --global # Install to ~/.agents/skills/
 ```
 
-## [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
-✅ open source · Python · ★ 101,082 · +417 stars today
+## [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+✅ open source · Python · ★ 9,165 · +851 stars today, +2748 this week
 
-**What it is:** real time face swap and one-click video deepfake with only a single image
+**What it is:** Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
 **Quick start (from its README):**
 ```
--   [Visual Studio 2022 Runtimes (Windows)](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
-
-**2. Clone the Repository**
+uv tool install reverse-api-engineer   # or: pip install reverse-api-engineer
 ```
 
-## [1jehuang/jcode](https://github.com/1jehuang/jcode)
-✅ open source · Rust · ★ 23,838 · +338 stars today
+## [ruvnet/RuView](https://github.com/ruvnet/RuView)
+✅ open source · Rust · ★ 110,291 · +649 stars today
 
-**What it is:** High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+**What it is:** π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 
 **How to start:** open the repo and follow its README.
 
 ## [earendil-works/pi](https://github.com/earendil-works/pi)
-✅ open source · TypeScript · ★ 128,741 · +321 stars today
+✅ open source · TypeScript · ★ 129,149 · +526 stars today
 
 **What it is:** AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
@@ -176,18 +147,8 @@ uipro init --ai universal --global # Install to ~/.agents/skills/
 curl -fsSL https://pi.dev/install.sh | sh
 ```
 
-## [google/skills](https://github.com/google/skills)
-✅ open source · Python · ★ 26,928 · +117 stars today
-
-**What it is:** Agent Skills for Google products and technologies
-
-**Quick start (from its README):**
-```
-npx skills add google/skills
-```
-
 ## [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-✅ open source · Go · ★ 60,174 · +63 stars today
+✅ open source · Go · ★ 60,606 · +414 stars today
 
 **What it is:** Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 
@@ -196,22 +157,45 @@ npx skills add google/skills
 npx skills add alibaba/open-code-review
 ```
 
+## [vllm-project/vllm](https://github.com/vllm-project/vllm)
+✅ open source · Python · ★ 99,503 · +55 stars today
+
+**What it is:** A high-throughput and memory-efficient inference and serving engine for LLMs
+
+**Quick start (from its README):**
+```
+uv pip install vllm
+vllm download-kernels  # precompiled kernels for faster startup
+```
+
+## [appwrite/appwrite](https://github.com/appwrite/appwrite)
+✅ open source · TypeScript · ★ 59,320 · +34 stars today
+
+**What it is:** The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
+
+**How to start:** open the repo and follow its README.
+
+## [mlflow/mlflow](https://github.com/mlflow/mlflow)
+✅ open source · Python · ★ 29,981 · +14 stars today
+
+**What it is:** The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+
+**How to start:** open the repo and follow its README.
+
 ## [openai/plugins](https://github.com/openai/plugins)
-⚠️ licence: NONE · JavaScript · ★ 12,862 · +3920 stars this week
+⚠️ licence: NONE · JavaScript · ★ 13,007 · +3459 stars this week
 
 **What it is:** This repository contains a curated collection of Codex plugin examples.
 
 **How to start:** open the repo and follow its README.
 
-## [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
-⚠️ licence: NOASSERTION · HTML · ★ 7,668 · +127 stars today
+## [n8n-io/n8n](https://github.com/n8n-io/n8n)
+⚠️ licence: NOASSERTION · TypeScript · ★ 215,319 · +139 stars today
 
-**What it is:** UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+**What it is:** Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 
 **Quick start (from its README):**
 ```
-npx transitions-dev add card-resize      # free, no account needed
-npx transitions-dev add --free           # every free transition at once
-npx transitions-dev list                 # see everything available
+curl -fsSL https://get.n8n.io | sh
 ```
 
