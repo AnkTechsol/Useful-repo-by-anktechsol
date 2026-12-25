@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-24. Open-source repos only.
+Names and links only. Updated 2026-12-25. Open-source repos only.
 
 ## This hub
 
@@ -10,24 +10,27 @@ Names and links only. Updated 2026-12-24. Open-source repos only.
 
 ## Trending today
 
-- mattpocock/skills: https://github.com/mattpocock/skills
-- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
 - shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
-- fastrepl/anarlog: https://github.com/fastrepl/anarlog
 - sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
-- NVIDIA/NOCA: https://github.com/NVIDIA/NOCA
 - HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
+- stablyai/orca: https://github.com/stablyai/orca
+- NVIDIA/garak: https://github.com/NVIDIA/garak
 - google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
 - 0x4m4/hexstrike-ai: https://github.com/0x4m4/hexstrike-ai
 - deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
+- NVIDIA/NOCA: https://github.com/NVIDIA/NOCA
 - nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- pingdotgg/t3code: https://github.com/pingdotgg/t3code
 - kalil0321/reverse-api-engineer: https://github.com/kalil0321/reverse-api-engineer
-- ruvnet/RuView: https://github.com/ruvnet/RuView
-- earendil-works/pi: https://github.com/earendil-works/pi
+- google-gemini/demolab: https://github.com/google-gemini/demolab
+- hacksider/Deep-Live-Cam: https://github.com/hacksider/Deep-Live-Cam
 - alibaba/open-code-review: https://github.com/alibaba/open-code-review
-- vllm-project/vllm: https://github.com/vllm-project/vllm
-- appwrite/appwrite: https://github.com/appwrite/appwrite
-- mlflow/mlflow: https://github.com/mlflow/mlflow
+- earendil-works/pi: https://github.com/earendil-works/pi
+- fastrepl/anarlog: https://github.com/fastrepl/anarlog
+- Thysrael/Horizon: https://github.com/Thysrael/Horizon
+- google/skills: https://github.com/google/skills
+- pydantic/monty: https://github.com/pydantic/monty
+- DenisSergeevitch/ex-ussr-kinship-research: https://github.com/DenisSergeevitch/ex-ussr-kinship-research
 
 ## Guides (use cases + how to)
 
@@ -52,6 +55,7 @@ Names and links only. Updated 2026-12-24. Open-source repos only.
 - anthropics/claude-plugins-official: https://github.com/anthropics/claude-plugins-official
 - alirezarezvani/claude-skills: https://github.com/alirezarezvani/claude-skills
 - vercel-labs/skills: https://github.com/vercel-labs/skills
+- mattpocock/skills: https://github.com/mattpocock/skills
 - wshobson/agents: https://github.com/wshobson/agents
 - K-Dense-AI/scientific-agent-skills: https://github.com/K-Dense-AI/scientific-agent-skills
 - fcakyon/claude-codex-settings: https://github.com/fcakyon/claude-codex-settings
