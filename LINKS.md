@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-25. Open-source repos only.
+Names and links only. Updated 2026-12-26. Open-source repos only.
 
 ## This hub
 
@@ -10,27 +10,27 @@ Names and links only. Updated 2026-12-25. Open-source repos only.
 
 ## Trending today
 
-- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
-- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
+- fastrepl/anarlog: https://github.com/fastrepl/anarlog
 - HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
-- stablyai/orca: https://github.com/stablyai/orca
+- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
+- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
 - NVIDIA/garak: https://github.com/NVIDIA/garak
+- ccch1mneyyy/dsh-Go: https://github.com/ccch1mneyyy/dsh-Go
+- deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
+- nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
 - 0x4m4/hexstrike-ai: https://github.com/0x4m4/hexstrike-ai
-- deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
-- NVIDIA/NOCA: https://github.com/NVIDIA/NOCA
-- nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- pingdotgg/t3code: https://github.com/pingdotgg/t3code
 - kalil0321/reverse-api-engineer: https://github.com/kalil0321/reverse-api-engineer
+- 1jehuang/jcode: https://github.com/1jehuang/jcode
+- pingdotgg/t3code: https://github.com/pingdotgg/t3code
 - google-gemini/demolab: https://github.com/google-gemini/demolab
-- hacksider/Deep-Live-Cam: https://github.com/hacksider/Deep-Live-Cam
 - alibaba/open-code-review: https://github.com/alibaba/open-code-review
-- earendil-works/pi: https://github.com/earendil-works/pi
-- fastrepl/anarlog: https://github.com/fastrepl/anarlog
-- Thysrael/Horizon: https://github.com/Thysrael/Horizon
-- google/skills: https://github.com/google/skills
+- thesysdev/openui: https://github.com/thesysdev/openui
 - pydantic/monty: https://github.com/pydantic/monty
-- DenisSergeevitch/ex-ussr-kinship-research: https://github.com/DenisSergeevitch/ex-ussr-kinship-research
+- Gamer92000/echo-dot-assist: https://github.com/Gamer92000/echo-dot-assist
+- 0x0funky/agent-sprite-forge: https://github.com/0x0funky/agent-sprite-forge
+- ccch1mneyyy/dsh-TUI: https://github.com/ccch1mneyyy/dsh-TUI
+- mlflow/mlflow: https://github.com/mlflow/mlflow
 
 ## Guides (use cases + how to)
 
