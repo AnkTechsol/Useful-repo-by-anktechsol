@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-26. Open-source repos only.
+Names and links only. Updated 2026-12-27. Open-source repos only.
 
 ## This hub
 
@@ -13,24 +13,23 @@ Names and links only. Updated 2026-12-26. Open-source repos only.
 - fastrepl/anarlog: https://github.com/fastrepl/anarlog
 - HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
 - sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
-- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
 - NVIDIA/garak: https://github.com/NVIDIA/garak
-- ccch1mneyyy/dsh-Go: https://github.com/ccch1mneyyy/dsh-Go
+- hacksider/Deep-Live-Cam: https://github.com/hacksider/Deep-Live-Cam
+- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
 - deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
-- nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- google-gemini/gemini-skills: https://github.com/google-gemini/gemini-skills
-- 0x4m4/hexstrike-ai: https://github.com/0x4m4/hexstrike-ai
 - kalil0321/reverse-api-engineer: https://github.com/kalil0321/reverse-api-engineer
-- 1jehuang/jcode: https://github.com/1jehuang/jcode
-- pingdotgg/t3code: https://github.com/pingdotgg/t3code
-- google-gemini/demolab: https://github.com/google-gemini/demolab
-- alibaba/open-code-review: https://github.com/alibaba/open-code-review
-- thesysdev/openui: https://github.com/thesysdev/openui
-- pydantic/monty: https://github.com/pydantic/monty
-- Gamer92000/echo-dot-assist: https://github.com/Gamer92000/echo-dot-assist
-- 0x0funky/agent-sprite-forge: https://github.com/0x0funky/agent-sprite-forge
-- ccch1mneyyy/dsh-TUI: https://github.com/ccch1mneyyy/dsh-TUI
+- nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- Thysrael/Horizon: https://github.com/Thysrael/Horizon
 - mlflow/mlflow: https://github.com/mlflow/mlflow
+- thesysdev/openui: https://github.com/thesysdev/openui
+- future-agi/future-agi: https://github.com/future-agi/future-agi
+- google-gemini/demolab: https://github.com/google-gemini/demolab
+- 0x0funky/agent-sprite-forge: https://github.com/0x0funky/agent-sprite-forge
+- alibaba/open-code-review: https://github.com/alibaba/open-code-review
+- anthropics/claude-code-action: https://github.com/anthropics/claude-code-action
+- meta/astryx: https://github.com/meta/astryx
+- agegr/pi-web: https://github.com/agegr/pi-web
+- sergebulaev/linkedin-skills: https://github.com/sergebulaev/linkedin-skills
 
 ## Guides (use cases + how to)
 
