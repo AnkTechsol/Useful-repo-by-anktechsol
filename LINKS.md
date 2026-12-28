@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-27. Open-source repos only.
+Names and links only. Updated 2026-12-28. Open-source repos only.
 
 ## This hub
 
@@ -10,26 +10,21 @@ Names and links only. Updated 2026-12-27. Open-source repos only.
 
 ## Trending today
 
+- nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - fastrepl/anarlog: https://github.com/fastrepl/anarlog
 - HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
+- hacksider/Deep-Live-Cam: https://github.com/hacksider/Deep-Live-Cam
 - sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
 - NVIDIA/garak: https://github.com/NVIDIA/garak
-- hacksider/Deep-Live-Cam: https://github.com/hacksider/Deep-Live-Cam
-- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice
 - deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
-- kalil0321/reverse-api-engineer: https://github.com/kalil0321/reverse-api-engineer
-- nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- Panniantong/Agent-Reach: https://github.com/Panniantong/Agent-Reach
 - Thysrael/Horizon: https://github.com/Thysrael/Horizon
+- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
+- Gamer92000/echo-dot-assist: https://github.com/Gamer92000/echo-dot-assist
 - mlflow/mlflow: https://github.com/mlflow/mlflow
-- thesysdev/openui: https://github.com/thesysdev/openui
-- future-agi/future-agi: https://github.com/future-agi/future-agi
-- google-gemini/demolab: https://github.com/google-gemini/demolab
 - 0x0funky/agent-sprite-forge: https://github.com/0x0funky/agent-sprite-forge
-- alibaba/open-code-review: https://github.com/alibaba/open-code-review
-- anthropics/claude-code-action: https://github.com/anthropics/claude-code-action
-- meta/astryx: https://github.com/meta/astryx
-- agegr/pi-web: https://github.com/agegr/pi-web
 - sergebulaev/linkedin-skills: https://github.com/sergebulaev/linkedin-skills
+- lusor-ai/lusor: https://github.com/lusor-ai/lusor
 
 ## Guides (use cases + how to)
 
