@@ -1,19 +1,9 @@
-# Trending for AI agents and tools: 2026-12-28
+# Trending for AI agents and tools: 2026-12-29
 
 Auto-generated from [github.com/trending](https://github.com/trending) (daily and weekly), filtered for AI, agents, skills, MCP and automation. Open-source repos are listed first. Repos marked ⚠️ have no OSI-style licence or an unusual star spike, so check before using them. Quick-start snippets are auto-extracted from each README: read the README before running anything.
 
-## [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
-✅ open source · ⚠️ unusual star spike, verify before trusting · TypeScript · ★ 14,864 · +8024 stars this week
-
-**What it is:** Cinematic launch films and motion design from code, directed by your coding agent.
-
-**Quick start (from its README):**
-```
-npx skills add Leonxlnx/cinetic --skill cinetic-studio
-```
-
 ## [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-✅ open source · Python · ★ 174,231 · +7935 stars this week
+✅ open source · Python · ★ 175,303 · +8272 stars this week
 
 **What it is:** An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
@@ -32,31 +22,31 @@ uipro init --ai universal --global # Install to ~/.agents/skills/
 ```
 
 ## [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-✅ open source · ⚠️ unusual star spike, verify before trusting · Python · ★ 14,300 · +7331 stars this week
+✅ open source · ⚠️ unusual star spike, verify before trusting · Python · ★ 15,022 · +7825 stars this week
 
 **What it is:** Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
 **How to start:** open the repo and follow its README.
 
-## [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
-✅ open source · ⚠️ unusual star spike, verify before trusting · TypeScript · ★ 6,354 · +3707 stars this week
+## [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+✅ open source · ⚠️ unusual star spike, verify before trusting · Python · ★ 14,195 · +7304 stars this week
 
-**What it is:** OpenHack is a local AI security scanner. Connect your AI provider, pick a project or a target, and review findings in a browser dashboard or your terminal.
-
-**Quick start (from its README):**
-```
-curl -fsSL https://install.openhack.com | sh
-```
-
-## [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
-✅ open source · Rust · ★ 15,031 · +3474 stars this week
-
-**What it is:** Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+**What it is:** NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 
 **How to start:** open the repo and follow its README.
 
+## [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+✅ open source · ⚠️ unusual star spike, verify before trusting · TypeScript · ★ 15,505 · +6968 stars this week
+
+**What it is:** Cinematic launch films and motion design from code, directed by your coding agent.
+
+**Quick start (from its README):**
+```
+npx skills add Leonxlnx/cinetic --skill cinetic-studio
+```
+
 ## [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-✅ open source · Python · ★ 44,451 · +3217 stars this week
+✅ open source · Python · ★ 44,745 · +3228 stars this week
 
 **What it is:** "Vibe-Trading: Your Personal Trading Agent"
 
@@ -68,7 +58,7 @@ vibe-trading
 ```
 
 ## [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
-✅ open source · Python · ★ 102,800 · +2940 stars this week
+✅ open source · Python · ★ 103,115 · +2978 stars this week
 
 **What it is:** real time face swap and one-click video deepfake with only a single image
 
@@ -79,43 +69,33 @@ vibe-trading
 **2. Clone the Repository**
 ```
 
-## [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-✅ open source · Python · ★ 55,603 · +2930 stars this week
+## [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+✅ open source · Rust · ★ 15,252 · +2923 stars this week
 
-**What it is:** 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-**Quick start (from its README):**
-```
-gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v23.6.0
-gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v23.6.0
-```
-
-## [NVIDIA/garak](https://github.com/NVIDIA/garak)
-✅ open source · Python · ★ 13,559 · +2921 stars this week
-
-**What it is:** garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Fram...
-
-**Quick start (from its README):**
-```
-python -m pip install -U garak
-```
-
-## [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
-✅ open source · C++ · ★ 13,015 · +2004 stars this week
-
-**What it is:** A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+**What it is:** Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 **How to start:** open the repo and follow its README.
 
 ## [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-✅ open source · Python · ★ 127,859 · +1913 stars today
+✅ open source · Python · ★ 129,465 · +2232 stars today, +5726 this week
 
 **What it is:** Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
 **How to start:** open the repo and follow its README.
 
+## [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+✅ open source · Python · ★ 9,279 · +1953 stars this week
+
+**What it is:** Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+
+**Quick start (from its README):**
+```
+python3 scripts/selftest.py          # install, accounts, tests, and which skills work right now
+python3 scripts/selftest.py --fresh  # clone to a temp dir and check a genuinely clean install
+```
+
 ## [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
-✅ open source · Python · ★ 22,050 · +1579 stars today, +4365 this week
+✅ open source · Python · ★ 23,218 · +1853 stars today, +6163 this week
 
 **What it is:** 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
 
@@ -127,8 +107,18 @@ python -m pip install -U garak
 <summary><strong>Manual Configuration & Balanced Digest Example</strong></summary>
 ```
 
+## [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+✅ open source · C · ★ 4,457 · +1556 stars this week
+
+**What it is:** Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
+
+**Quick start (from its README):**
+```
+scripts/setup.sh
+```
+
 ## [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-✅ open source · Python · ★ 26,721 · +1547 stars today
+✅ open source · Python · ★ 29,133 · +1546 stars today, +5795 this week
 
 **What it is:** Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens.
 
@@ -139,32 +129,8 @@ decepticon onboard
 decepticon
 ```
 
-## [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
-✅ open source · C · ★ 4,268 · +1523 stars this week
-
-**What it is:** Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
-
-**Quick start (from its README):**
-```
-scripts/setup.sh
-```
-
-## [mlflow/mlflow](https://github.com/mlflow/mlflow)
-✅ open source · Python · ★ 30,692 · +1320 stars this week
-
-**What it is:** The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
-
-**How to start:** open the repo and follow its README.
-
-## [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
-✅ open source · ⚠️ unusual star spike, verify before trusting · Rust · ★ 2,810 · +1183 stars today
-
-**What it is:** Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-
-**How to start:** open the repo and follow its README.
-
 ## [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
-✅ open source · Python · ★ 9,901 · +770 stars today, +1780 this week
+✅ open source · Python · ★ 11,879 · +1492 stars today, +3153 this week
 
 **What it is:** Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
@@ -175,37 +141,46 @@ claude plugin install agent-sprite-forge@agent-sprite-forge
 python -m pip install "numpy>=1.26" "Pillow>=10.1" "scipy>=1.11"
 ```
 
-## [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
-✅ open source · Python · ★ 8,456 · +675 stars today
+## [mlflow/mlflow](https://github.com/mlflow/mlflow)
+✅ open source · Python · ★ 30,828 · +1426 stars this week
 
-**What it is:** Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+**What it is:** The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+
+**How to start:** open the repo and follow its README.
+
+## [mattpocock/skills](https://github.com/mattpocock/skills)
+✅ open source · Shell · ★ 359,952 · +1073 stars today
+
+**What it is:** Skills for Real Engineers. Straight from my .agents directory.
+
+**How to start:** open the repo and follow its README.
+
+## [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
+✅ open source · Rust · ★ 4,643 · +841 stars today
+
+**What it is:** Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+
+**How to start:** open the repo and follow its README.
+
+## [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+✅ open source · Rust · ★ 132,424 · +528 stars today
+
+**What it is:** The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 **Quick start (from its README):**
 ```
-python3 scripts/selftest.py          # install, accounts, tests, and which skills work right now
-python3 scripts/selftest.py --fresh  # clone to a temp dir and check a genuinely clean install
+npx impeccable install
 ```
 
-## [lusor-ai/lusor](https://github.com/lusor-ai/lusor)
-✅ open source · TypeScript · ★ 2,172 · +58 stars today
+## [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
+✅ open source · Go · ★ 96,360 · +273 stars today
 
-**What it is:** Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
-
-**Quick start (from its README):**
-```
-npm install @lusor/sdk
-export LUSOR_API_KEY="lusor_..."
-```
-
-## [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
-⚠️ licence: NOASSERTION · HTML · ★ 8,454 · +1326 stars this week
-
-**What it is:** UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.
+**What it is:** RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 
 **How to start:** open the repo and follow its README.
 
 ## [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
-⚠️ licence: NOASSERTION · Python · ★ 87,743 · +963 stars today
+⚠️ licence: NOASSERTION · Python · ★ 88,858 · +2587 stars this week
 
 **What it is:** Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
@@ -214,5 +189,33 @@ export LUSOR_API_KEY="lusor_..."
 Install or update the global mineru Skill from opendatalab/MinerU.
 Check that the MinerU 4.x CLI works and help me set up local parsing.
 Ask before uploading any documents to a remote service.
+```
+
+## [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+⚠️ licence: NOASSERTION · Python · ★ 277,115 · +365 stars today
+
+**What it is:** Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone.
+
+**Quick start (from its README):**
+```
+hermes              # Interactive CLI — start a conversation
+hermes model        # Choose your LLM provider and model
+hermes tools        # Configure which tools are enabled
+hermes config set   # Set individual config values
+hermes config get   # Print individual config values
+hermes gateway      # Start the messaging gateway (Telegram, Discord, etc.)
+hermes setup        # Run the full setup wizard (configures everything at once)
+hermes update       # Update to the latest version
+hermes doctor       # Diagnose any issues
+```
+
+## [shinyobjectz/raea](https://github.com/shinyobjectz/raea)
+⚠️ licence: NOASSERTION · TypeScript · ★ 6,991 · +222 stars today
+
+**What it is:** Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
+
+**Quick start (from its README):**
+```
+curl -fsSL https://raea.io/install | sh
 ```
 

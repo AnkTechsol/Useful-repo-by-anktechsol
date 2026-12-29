@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-28. Open-source repos only.
+Names and links only. Updated 2026-12-29. Open-source repos only.
 
 ## This hub
 
@@ -11,20 +11,20 @@ Names and links only. Updated 2026-12-28. Open-source repos only.
 ## Trending today
 
 - nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- fastrepl/anarlog: https://github.com/fastrepl/anarlog
 - HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
 - hacksider/Deep-Live-Cam: https://github.com/hacksider/Deep-Live-Cam
-- sickn33/agentic-awesome-skills: https://github.com/sickn33/agentic-awesome-skills
-- NVIDIA/garak: https://github.com/NVIDIA/garak
-- deepseek-ai/3FS: https://github.com/deepseek-ai/3FS
+- fastrepl/anarlog: https://github.com/fastrepl/anarlog
 - Panniantong/Agent-Reach: https://github.com/Panniantong/Agent-Reach
-- Thysrael/Horizon: https://github.com/Thysrael/Horizon
-- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
-- Gamer92000/echo-dot-assist: https://github.com/Gamer92000/echo-dot-assist
-- mlflow/mlflow: https://github.com/mlflow/mlflow
-- 0x0funky/agent-sprite-forge: https://github.com/0x0funky/agent-sprite-forge
 - sergebulaev/linkedin-skills: https://github.com/sergebulaev/linkedin-skills
-- lusor-ai/lusor: https://github.com/lusor-ai/lusor
+- Thysrael/Horizon: https://github.com/Thysrael/Horizon
+- Gamer92000/echo-dot-assist: https://github.com/Gamer92000/echo-dot-assist
+- BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
+- 0x0funky/agent-sprite-forge: https://github.com/0x0funky/agent-sprite-forge
+- mlflow/mlflow: https://github.com/mlflow/mlflow
+- mattpocock/skills: https://github.com/mattpocock/skills
+- thisnick/agent-wechat: https://github.com/thisnick/agent-wechat
+- pbakaus/impeccable: https://github.com/pbakaus/impeccable
+- infiniflow/ragflow: https://github.com/infiniflow/ragflow
 
 ## Guides (use cases + how to)
 
@@ -49,7 +49,6 @@ Names and links only. Updated 2026-12-28. Open-source repos only.
 - anthropics/claude-plugins-official: https://github.com/anthropics/claude-plugins-official
 - alirezarezvani/claude-skills: https://github.com/alirezarezvani/claude-skills
 - vercel-labs/skills: https://github.com/vercel-labs/skills
-- mattpocock/skills: https://github.com/mattpocock/skills
 - wshobson/agents: https://github.com/wshobson/agents
 - K-Dense-AI/scientific-agent-skills: https://github.com/K-Dense-AI/scientific-agent-skills
 - fcakyon/claude-codex-settings: https://github.com/fcakyon/claude-codex-settings
@@ -87,7 +86,6 @@ Names and links only. Updated 2026-12-28. Open-source repos only.
 
 ## Creator: video, reels and captions
 
-- kajisho5/ffmpeg-skill: https://github.com/kajisho5/ffmpeg-skill
 - 6missedcalls/video-editing-skill: https://github.com/6missedcalls/video-editing-skill
 - waseemnasir2k26/reelforge: https://github.com/waseemnasir2k26/reelforge
 - philippprimisser-max/whisper-word-captions: https://github.com/philippprimisser-max/whisper-word-captions
