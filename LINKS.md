@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-30. Open-source repos only.
+Names and links only. Updated 2026-12-31. Open-source repos only.
 
 ## This hub
 
@@ -10,22 +10,21 @@ Names and links only. Updated 2026-12-30. Open-source repos only.
 
 ## Trending today
 
+- ccch1mneyyy/dsh-Go: https://github.com/ccch1mneyyy/dsh-Go
 - nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- Leonxlnx/cinetic: https://github.com/Leonxlnx/cinetic
-- hacksider/Deep-Live-Cam: https://github.com/hacksider/Deep-Live-Cam
-- HKUDS/Vibe-Trading: https://github.com/HKUDS/Vibe-Trading
-- sergebulaev/linkedin-skills: https://github.com/sergebulaev/linkedin-skills
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
-- fastrepl/anarlog: https://github.com/fastrepl/anarlog
-- 0x0funky/agent-sprite-forge: https://github.com/0x0funky/agent-sprite-forge
-- thisnick/agent-wechat: https://github.com/thisnick/agent-wechat
-- Panniantong/Agent-Reach: https://github.com/Panniantong/Agent-Reach
-- Gamer92000/echo-dot-assist: https://github.com/Gamer92000/echo-dot-assist
-- mlflow/mlflow: https://github.com/mlflow/mlflow
 - Thysrael/Horizon: https://github.com/Thysrael/Horizon
+- Panniantong/Agent-Reach: https://github.com/Panniantong/Agent-Reach
+- Leonxlnx/cinetic: https://github.com/Leonxlnx/cinetic
+- sergebulaev/linkedin-skills: https://github.com/sergebulaev/linkedin-skills
+- anhao/ai-pose-gallery-zh: https://github.com/anhao/ai-pose-gallery-zh
+- 0x0funky/agent-sprite-forge: https://github.com/0x0funky/agent-sprite-forge
 - mattpocock/skills: https://github.com/mattpocock/skills
-- pbakaus/impeccable: https://github.com/pbakaus/impeccable
-- infiniflow/ragflow: https://github.com/infiniflow/ragflow
+- Gamer92000/echo-dot-assist: https://github.com/Gamer92000/echo-dot-assist
+- firecrawl/firecrawl: https://github.com/firecrawl/firecrawl
+- bytedance/deer-flow: https://github.com/bytedance/deer-flow
+- KeygraphHQ/shannon: https://github.com/KeygraphHQ/shannon
+- hatchet-dev/hatchet: https://github.com/hatchet-dev/hatchet
 
 ## Guides (use cases + how to)
 
