@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2026-12-31. Open-source repos only.
+Names and links only. Updated 2027-01-01. Open-source repos only.
 
 ## This hub
 
@@ -10,20 +10,22 @@ Names and links only. Updated 2026-12-31. Open-source repos only.
 
 ## Trending today
 
-- ccch1mneyyy/dsh-Go: https://github.com/ccch1mneyyy/dsh-Go
-- nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
-- Thysrael/Horizon: https://github.com/Thysrael/Horizon
 - Panniantong/Agent-Reach: https://github.com/Panniantong/Agent-Reach
-- Leonxlnx/cinetic: https://github.com/Leonxlnx/cinetic
+- Thysrael/Horizon: https://github.com/Thysrael/Horizon
+- nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - sergebulaev/linkedin-skills: https://github.com/sergebulaev/linkedin-skills
 - anhao/ai-pose-gallery-zh: https://github.com/anhao/ai-pose-gallery-zh
-- 0x0funky/agent-sprite-forge: https://github.com/0x0funky/agent-sprite-forge
-- mattpocock/skills: https://github.com/mattpocock/skills
 - Gamer92000/echo-dot-assist: https://github.com/Gamer92000/echo-dot-assist
-- firecrawl/firecrawl: https://github.com/firecrawl/firecrawl
+- mattpocock/skills: https://github.com/mattpocock/skills
 - bytedance/deer-flow: https://github.com/bytedance/deer-flow
+- firecrawl/firecrawl: https://github.com/firecrawl/firecrawl
+- unslothai/unsloth: https://github.com/unslothai/unsloth
+- t8y2/motty: https://github.com/t8y2/motty
+- huggingface/speech-to-speech: https://github.com/huggingface/speech-to-speech
 - KeygraphHQ/shannon: https://github.com/KeygraphHQ/shannon
+- NVIDIA/SkillEvaluator: https://github.com/NVIDIA/SkillEvaluator
+- AlexsJones/llmfit: https://github.com/AlexsJones/llmfit
 - hatchet-dev/hatchet: https://github.com/hatchet-dev/hatchet
 
 ## Guides (use cases + how to)
