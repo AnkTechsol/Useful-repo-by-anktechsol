@@ -1,6 +1,6 @@
 # All links
 
-Names and links only. Updated 2027-01-01. Open-source repos only.
+Names and links only. Updated 2027-01-02. Open-source repos only.
 
 ## This hub
 
@@ -13,20 +13,21 @@ Names and links only. Updated 2027-01-01. Open-source repos only.
 - BitterSecurity/Decepticon: https://github.com/BitterSecurity/Decepticon
 - Panniantong/Agent-Reach: https://github.com/Panniantong/Agent-Reach
 - Thysrael/Horizon: https://github.com/Thysrael/Horizon
+- kalil0321/reverse-api-engineer: https://github.com/kalil0321/reverse-api-engineer
 - nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - sergebulaev/linkedin-skills: https://github.com/sergebulaev/linkedin-skills
 - anhao/ai-pose-gallery-zh: https://github.com/anhao/ai-pose-gallery-zh
+- bytedance/deer-flow: https://github.com/bytedance/deer-flow
 - Gamer92000/echo-dot-assist: https://github.com/Gamer92000/echo-dot-assist
 - mattpocock/skills: https://github.com/mattpocock/skills
-- bytedance/deer-flow: https://github.com/bytedance/deer-flow
 - firecrawl/firecrawl: https://github.com/firecrawl/firecrawl
-- unslothai/unsloth: https://github.com/unslothai/unsloth
-- t8y2/motty: https://github.com/t8y2/motty
-- huggingface/speech-to-speech: https://github.com/huggingface/speech-to-speech
 - KeygraphHQ/shannon: https://github.com/KeygraphHQ/shannon
-- NVIDIA/SkillEvaluator: https://github.com/NVIDIA/SkillEvaluator
-- AlexsJones/llmfit: https://github.com/AlexsJones/llmfit
 - hatchet-dev/hatchet: https://github.com/hatchet-dev/hatchet
+- unslothai/unsloth: https://github.com/unslothai/unsloth
+- huggingface/speech-to-speech: https://github.com/huggingface/speech-to-speech
+- NVIDIA/SkillEvaluator: https://github.com/NVIDIA/SkillEvaluator
+- t8y2/motty: https://github.com/t8y2/motty
+- AlexsJones/llmfit: https://github.com/AlexsJones/llmfit
 
 ## Guides (use cases + how to)
 
